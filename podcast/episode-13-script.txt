@@ -1,0 +1,25 @@
+Lesson Thirteen. De-risk the fix: mistake-proofing and F M E A.
+
+You've chosen a countermeasure. Before you roll it out, two moves make it far more likely to work, and far less likely to bite you: design it so the mistake can't happen, and look ahead for how it might fail.
+
+First, mistake-proofing, known by its Japanese name, poka-yoke, from the Toyota engineer Shigeo Shingo. It's one of the most beautiful ideas in problem solving. Instead of asking people to try harder not to make a mistake — which always fails eventually, because humans — you redesign the task so the mistake is impossible, or instantly obvious. Everyday examples: a U S B-C plug that fits either way up, so you can't insert it wrong; a car that won't start unless it's in park; a form that won't submit until the required field is filled.
+
+There's a hierarchy, strongest first. Best is elimination — remove the chance entirely. For us: release express orders instantly, so there's no queue to get stuck in. Next is prevention — make the error impossible. The system simply won't let an express order be batched; it jumps the queue automatically. And third is detection — catch it immediately if it slips through. A screen flashes any express order still unpacked by three in the afternoon. Notice how much stronger these are than "remind the team to watch for express orders". A reminder relies on memory and attention; a poka-yoke relies on the design. So whenever your fix is "people will remember to", push it up the hierarchy, until the system carries the load instead of the human.
+
+Second, a light F M E A — look before it fails. F M E A stands for Failure Modes and Effects Analysis: a structured way to ask, of your new fix, "what could go wrong, how bad, how likely, and would we notice?" You don't need the full automotive version. For each way the fix could fail, score three things, one to ten. Severity — how bad if it happens. Occurrence — how likely to happen. And detection — how likely we'd miss it, and here, high is bad: ten means we'd never notice. Multiply them together for a Risk Priority Number, and tackle the biggest numbers first.
+
+For "auto-prioritise express", a failure mode might be: the priority flag gets set on the wrong orders, delaying standard ones. Severity six, occurrence three, detection five — that's a Risk Priority Number of ninety, worth adding a check for. This little table turns "I hope it works" into a ranked list of what to shore up before launch. And it pairs naturally with mistake-proofing: your highest numbers are exactly where to add a safeguard.
+
+The goal of this lesson, in one line: make the right thing the easy thing, and know in advance how your fix could break. A countermeasure that depends on everyone being careful forever is not finished.
+
+For your exercise: take your chosen fix and push it up the mistake-proofing hierarchy — can you move it from "people remember" to "the system prevents"? Then list three to five ways your fix could fail, score severity, occurrence and detection, and add a safeguard to your top one or two risks before you pilot.
+
+Now, three questions.
+
+One. Why is a poka-yoke stronger than "remind people to be careful"? ... Because it relies on the design, not on human memory and attention, which eventually fail.
+
+Two. Order the mistake-proofing hierarchy, strongest first. ... Elimination, then prevention, then detection.
+
+Three. In F M E A, does a high detection score mean good or bad? ... Bad — a high detection score means you're unlikely to catch the failure.
+
+Next module: making it real, and making it stick.

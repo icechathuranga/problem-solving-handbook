@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Foundations · Systematic Problem Solving</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a><header class="bar"><div class="wrap bar-in"><a class="brand" href="../index.html"><span class="belt"></span><span class="label"><b>SPS</b> Problem Solving</span></a><div class="bar-prog"><div class="track"><div class="fill" id="fill"></div></div><div class="prog-txt" id="progTxt">0 / 17 lessons</div></div><details class="nav"><summary>☰ Contents</summary><div class="nav-menu"><h5>Course</h5><a href="../index.html">Home / curriculum</a><a href="../podcast.html">🎧 Podcast (audio)</a><h5>Lessons</h5><a href="../lessons/00-foundations.html">0 · Foundations</a><a href="../lessons/01-define.html">1 · Define the Problem</a><a href="../lessons/02-understand.html">2 · Understand the Situation</a><a href="../lessons/03-root-cause.html">3 · Find the Root Cause</a><a href="../lessons/04-solve.html">4 · Solve</a><a href="../lessons/05-implement.html">5 · Implement & Sustain</a><a href="../lessons/06-master.html">6 · Master It</a><h5>Templates</h5><a href="../tools/problem-statement.html">Problem Statement</a><a href="../tools/is-is-not.html">Is / Is-Not</a><a href="../tools/logic-tree.html">Logic Tree</a><a href="../tools/5-whys.html">5 Whys</a><a href="../tools/fishbone.html">Fishbone</a><a href="../tools/pareto.html">Pareto</a><a href="../tools/decision-matrix.html">Decision Matrix</a><a href="../tools/impact-effort.html">Impact / Effort</a><a href="../tools/pdca.html">PDCA Plan</a><a href="../tools/a3.html">A3 One-Pager</a><h5>Reference</h5><a href="../reference/roadmap.html">The Roadmap</a><a href="../reference/method-map.html">Method Map</a><a href="../reference/rca-toolkit.html">Root-Cause Toolkit</a><a href="../reference/cognitive-traps.html">Cognitive Traps</a><a href="../reference/glossary.html">Glossary</a><a href="../reference/resources.html">Resources</a><a href="../reference/datasets.html">Practice Datasets</a></div></details><button class="icon-btn" id="theme" title="Toggle light / dark" aria-label="Toggle theme">◐</button></div></header>
+<main class="wrap" id="main"><article class="prose"><a class="lead-back" href="../index.html">← Course home</a>
+<h1>Module 0 · Foundations (Lessons 1–2)</h1>
+<p>Before any tool, two ideas. First, <strong>why</strong> careful problem solving beats the thing we all do by default — jump straight to a fix. Second, a single <strong>map</strong> of the whole journey, so that when you meet the 5 Whys or a fishbone later, you know exactly where it sits and what it's for. Two short lessons.</p>
+<hr>
+
+<div class="ep-head" id="ep-1"><h2>Lesson 1 — Why we jump to solutions, and what it costs</h2><label class="ep-check"><input type="checkbox" class="cb week-cb" data-week="1" aria-label="Mark Lesson 1 complete"> Mark Lesson 1 complete</label></div>
+<div class="audio-block"><span class="audio-label">🎧 Listen to this episode</span><audio controls preload="metadata" src="../podcast/episode-01.mp3"></audio></div>
+<h3>Listen / read</h3>
+<p>Here is a scene you know. A problem lands — "customers keep complaining their orders arrive late" — and within about thirty seconds someone has a solution. <em>Tell the warehouse to work faster. Add a step to double-check every order. Send an apology email.</em> The meeting ends, everyone feels productive, and three weeks later the orders are still late. Often they're worse, because now there's an extra checking step that slows things down.</p>
+<p>That reflex has a name: <strong>jumping to solutions</strong>. We leap from the <em>symptom</em> (what we see and feel) straight to a <em>fix</em>, skipping the two steps that actually matter — understanding the problem, and finding its cause. It feels fast. It is almost always slow, because an unaimed fix usually misses.</p>
+<p>The alternative isn't to think forever. It's to be <strong>systematic</strong>: to follow a short, repeatable path from symptom to root cause to a fix you can prove works. "Systematic" simply means you do the steps <em>in order</em> and you don't skip the awkward middle. That's the whole discipline. Everything else in this course — the 5 Whys, fishbone diagrams, Pareto charts — is just a tool that helps you do one of those steps well.</p>
+<p>Let's be precise about three words, because the rest of the course leans on them.</p>
+<ul>
+<li>A <strong>symptom</strong> is what you notice: the complaint, the delay, the error, the pain. "Orders are late" is a symptom.</li>
+<li>A <strong>root cause</strong> is the deepest reason the symptom keeps happening — the thing that, if you fix it, makes the symptom stop <em>and stay stopped</em>. "Nobody is told a rush order has arrived until the next morning" might be a root cause.</li>
+<li>A <strong>countermeasure</strong> is a change aimed at a root cause. It's a deliberately humble word (it comes from Toyota): not a heroic "solution", just a measure taken <em>against</em> a specific cause. If you can't name the cause it counters, it isn't one.</li>
+</ul>
+<p>Why do we jump, when we know better? Because our minds are built for speed, not accuracy. A few traps do most of the damage, and naming them is half the cure:</p>
+<ul>
+<li><strong>Confirmation bias</strong> — we look for evidence that our first guess is right and skip evidence that it's wrong. The person who already suspects the warehouse will "notice" every slow warehouse day and forget the slow <em>supplier</em> days.</li>
+<li><strong>Anchoring</strong> — the first explanation said out loud sticks, and everything after is measured against it rather than the facts.</li>
+<li><strong>Action bias</strong> — doing <em>something</em> feels better than investigating, so we reward the fast fixer and distrust the person who says "let's look first".</li>
+<li><strong>Treating the symptom</strong> — the apology email makes the complaint go quiet without touching why orders are late. The problem is now hidden, not solved.</li>
+</ul>
+<p>The cost of all this is real money and real trust. Every unaimed fix is effort spent, a process made more complicated, and a problem that comes back — which erodes the team's belief that problems <em>can</em> be solved. Systematic problem solving pays for itself the first time it stops you building the wrong fix.</p>
+<blockquote class="amber"><p><strong>The one habit.</strong> When a problem appears and you feel the pull to fix it, say out loud: <em>"That might be the answer. What's the question?"</em> Then spend your first effort on understanding and diagnosis. The fix comes last, and it comes aimed.</p></blockquote>
+<h3>Key terms</h3>
+<ul>
+<li><strong>Systematic problem solving</strong> — following a repeatable path (define → understand → diagnose → solve → sustain) without skipping steps.</li>
+<li><strong>Symptom</strong> vs <strong>root cause</strong> — what you notice vs the deepest fixable reason it keeps happening.</li>
+<li><strong>Countermeasure</strong> — a change aimed squarely at a named cause (not a vague "solution").</li>
+<li><strong>Confirmation bias / anchoring / action bias</strong> — the mental shortcuts that push us to jump to solutions.</li>
+</ul>
+<h3>Do this (20 min)</h3>
+<p>Write down a problem you actually have — at work or at home. Now notice your instinct and capture it: what's the very first fix that popped into your head? Good. Set it aside (you'll test it later). Underneath, write three questions you'd need answered before you could <em>trust</em> any fix. You've just done the hardest thing in the course: you paused between symptom and solution.</p>
+<h3>Self-check</h3>
+<ol>
+<li><strong>What does “jumping to solutions” skip?</strong> <details class="answer"><summary>Show answer</summary><div class="ans">Understanding the problem and finding its cause — the middle of the path.</div></details></li>
+<li><strong>Difference between a symptom and a root cause?</strong> <details class="answer"><summary>Show answer</summary><div class="ans">A symptom is what you notice; a root cause is the deepest reason it keeps happening — fix it and the symptom stays gone.</div></details></li>
+<li><strong>Why is “send an apology email” risky as a response to late orders?</strong> <details class="answer"><summary>Show answer</summary><div class="ans">It quiets the complaint without touching the cause, so the problem is hidden rather than solved.</div></details></li>
+</ol>
+<hr>
+
+<div class="ep-head" id="ep-2"><h2>Lesson 2 — The problem-solving cycle, and a map of the methods</h2><label class="ep-check"><input type="checkbox" class="cb week-cb" data-week="2" aria-label="Mark Lesson 2 complete"> Mark Lesson 2 complete</label></div>
+<div class="audio-block"><span class="audio-label">🎧 Listen to this episode</span><audio controls preload="metadata" src="../podcast/episode-02.mp3"></audio></div>
+<h3>Listen / read</h3>
+<p>There are many famous problem-solving "methods", and beginners often think they have to pick one and learn it like a religion. You don't. Underneath, they're all the same short loop, dressed in different words. Learn the loop once and the methods become easy to read.</p>
+<p>Here is the loop this course uses — five plain steps:</p>
+<div class="table-wrap"><table><thead><tr><th>Step</th><th>The question it answers</th><th>Main tools (coming up)</th></tr></thead><tbody>
+<tr><td><strong>1 · Define</strong></td><td>What exactly is the problem, and how big is it?</td><td>Problem statement · 5W2H · Is/Is-Not · logic tree</td></tr>
+<tr><td><strong>2 · Understand</strong></td><td>How does it really work today?</td><td>Go-and-see (gemba) · process map · simple data</td></tr>
+<tr><td><strong>3 · Diagnose</strong></td><td>What is the root cause?</td><td>5 Whys · fishbone · Pareto · verify with data</td></tr>
+<tr><td><strong>4 · Solve</strong></td><td>What change will fix the cause?</td><td>Brainstorm · decision matrix · poka-yoke · FMEA</td></tr>
+<tr><td><strong>5 · Sustain</strong></td><td>How do we keep it fixed?</td><td>PDCA pilot · standard work · a named owner</td></tr>
+</tbody></table></div>
+<p>Two things make this a <em>cycle</em>, not a straight line. First, you often loop back — data in step 3 sends you back to re-define in step 1, and that's a sign of good thinking, not failure. Second, it never really ends: a problem solved becomes a new standard, which reveals the next problem. That spirit of never-quite-finished improvement has a Japanese name you'll meet again — <strong>kaizen</strong>, "change for the better".</p>
+<p>Now the famous methods, each mapped onto that loop so you can recognise them in the wild:</p>
+<ul>
+<li><strong>PDCA — Plan, Do, Check, Act.</strong> The granddaddy, from the statistician Walter Shewhart and popularised by W. Edwards Deming in post-war Japan. (Deming preferred <strong>PDSA</strong>, with "Study" instead of "Check".) It's the engine of steps 4–5: plan a small change, do it, check what happened, act on what you learned. We use it in Module 5.</li>
+<li><strong>DMAIC — Define, Measure, Analyze, Improve, Control.</strong> The backbone of Lean Six Sigma. It's our same five steps with heavier use of statistics. If you've seen the sibling course, you already know this one.</li>
+<li><strong>8D — the Eight Disciplines.</strong> A team method Ford published in 1987 for recurring quality problems. Its distinctive moves: <em>contain</em> the problem first (stop the bleeding) and separate the <em>root cause</em> from the <em>escape point</em> (why nobody caught it). More in Module 6.</li>
+<li><strong>A3.</strong> Not a method so much as a discipline of telling the whole story — problem, analysis, cause, plan, results — on one sheet of A3 paper. Born at Toyota. It forces clarity. Module 6.</li>
+<li><strong>OODA — Observe, Orient, Decide, Act.</strong> A fast decision loop from the fighter pilot and strategist John Boyd, for problems where speed matters more than depth.</li>
+</ul>
+<p>And one tool that sits <em>above</em> all of them, because it tells you which kind of problem you even have:</p>
+<p><strong>Cynefin</strong> (a Welsh word, say "kuh-NEV-in"), created by Dave Snowden. It sorts situations into <strong>clear</strong> (obvious cause and effect — just apply the known best practice), <strong>complicated</strong> (knowable with expertise and analysis — this is where most of this course's tools shine), <strong>complex</strong> (cause only visible in hindsight — you must run small safe experiments, or "probes"), and <strong>chaotic</strong> (act first to stabilise, then investigate). The lesson: the 5 Whys is perfect for a complicated problem and actively misleading for a complex one. Knowing the difference stops you using the right tool on the wrong problem. We return to it in Module 6.</p>
+<blockquote><p>Don't memorise the acronyms. Remember the loop — <strong>Define, Understand, Diagnose, Solve, Sustain</strong> — and that every method is a flavour of it. The <a href="../reference/method-map.html">Method Map</a> reference lays them side by side.</p></blockquote>
+<h3>Key terms</h3>
+<ul>
+<li><strong>The cycle</strong> — Define → Understand → Diagnose → Solve → Sustain, looping as needed.</li>
+<li><strong>PDCA / PDSA</strong> — Plan-Do-Check(Study)-Act; the small-experiment engine (Shewhart, Deming).</li>
+<li><strong>DMAIC, 8D, A3, OODA</strong> — named methods, all variations on the same loop.</li>
+<li><strong>Cynefin</strong> — clear / complicated / complex / chaotic; tells you which kind of problem you have.</li>
+<li><strong>Kaizen</strong> — continuous “change for the better”; the mindset behind the cycle.</li>
+</ul>
+<h3>Do this (25 min)</h3>
+<p>Take the problem you wrote in Lesson 1. Sort it with Cynefin: is cause-and-effect <em>obvious</em>, <em>knowable with digging</em>, or <em>only clear in hindsight</em>? Most everyday work problems are "complicated" — knowable — which is good news: the tools ahead are built for exactly those. Then jot the five steps down the margin of a page; this is the skeleton you'll fill in as the course goes.</p>
+<h3>Self-check</h3>
+<ol>
+<li><strong>Name the five steps of the cycle.</strong> <details class="answer"><summary>Show answer</summary><div class="ans">Define, Understand, Diagnose, Solve, Sustain.</div></details></li>
+<li><strong>What does the “C” in PDCA stand for, and what did Deming prefer instead?</strong> <details class="answer"><summary>Show answer</summary><div class="ans">Check — Deming preferred “Study” (PDSA), to stress learning over inspection.</div></details></li>
+<li><strong>Why does the kind of problem (Cynefin) matter before you pick a tool?</strong> <details class="answer"><summary>Show answer</summary><div class="ans">Analytical tools like the 5 Whys fit “complicated” problems; for “complex” ones you must experiment instead, or they mislead you.</div></details></li>
+</ol>
+<hr>
+<h3>End of Module 0</h3>
+<p>You've got the mindset and the map. Next, <strong>Module 1 · Define</strong> — how to turn a vague complaint into a problem sharp enough to solve.</p>
+<div class="pagenav"><a href="../index.html">← Course home</a><a href="01-define.html">1 · Define →</a></div>
+</article></main>
+<footer><div class="wrap"><p>Systematic Problem Solving — A self-study course in systematic problem solving. Work through one lesson at a time; your progress saves in this browser. <a href="../index.html">Back to the curriculum</a>.</p></div></footer>
+<script src="../assets/curriculum.js"></script>
+<script>window.SPS_PAGE={"href": "lessons/00-foundations.html", "title": "Foundations"};</script>
+<script src="../assets/app.js"></script>
+</body>
+</html>

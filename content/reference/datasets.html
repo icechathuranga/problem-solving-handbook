@@ -1,0 +1,14 @@
+<h1>Practice Datasets</h1>
+<blockquote><p>Small, realistic CSV files in the <code>datasets/</code> folder. Open them in any spreadsheet. They all belong to the course's running example — late customer orders — so your practice connects into one story.</p></blockquote>
+<div class="table-wrap"><table><thead><tr><th>File</th><th>What's in it</th><th>Use it for</th></tr></thead><tbody>
+<tr><td><code>late-delivery-reasons.csv</code></td><td>Each reason an order was late, with a 2-week count (187 total).</td><td><a href="../lessons/03-root-cause.html#ep-9">Lesson 9</a> — build a <a href="../tools/pareto.html">Pareto chart</a>; find the vital few.</td></tr>
+<tr><td><code>delivery-times.csv</code></td><td>51 orders: type (standard/express), day &amp; time placed, promised vs actual days, on-time Y/N, late reason.</td><td><a href="../lessons/02-understand.html#ep-6">Lesson 6</a> — <strong>stratify</strong>: compare express vs standard, morning vs afternoon, by weekday.</td></tr>
+<tr><td><code>on-time-weekly.csv</code></td><td>21 weeks of on-time %, with notes marking a carrier change and the pilot.</td><td><a href="../lessons/02-understand.html#ep-6">Lesson 6</a> — draw a <strong>run chart</strong>; spot the step-change and the recovery.</td></tr>
+</tbody></table></div>
+<h3>Try these</h3>
+<ol>
+<li><strong>Stratify <code>delivery-times.csv</code>.</strong> Make a pivot (or just filter) on-time % by <code>order_type</code>. Express should look <em>worse</em> than standard — a scandal, and a clue. Then split by hour placed: what happens after 16:00?</li>
+<li><strong>Pareto <code>late-delivery-reasons.csv</code>.</strong> Sort descending, add a cumulative %. Which two reasons reach ~80%?</li>
+<li><strong>Run-chart <code>on-time-weekly.csv</code>.</strong> Plot week vs on-time %. When did it drop? What does the note on that week say? When did it recover?</li>
+</ol>
+<p>Answer key: express on-time ≈ 59% vs standard ≈ 79%; afternoon &amp; Monday express orders miss the cut-off; the weekly drop begins at the new-carrier week and recovers when the express-priority pilot starts.</p>

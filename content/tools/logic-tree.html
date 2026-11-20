@@ -1,0 +1,19 @@
+<h1>Logic / Issue Tree — [your problem]</h1>
+<blockquote><p>Covered in <a href="../lessons/01-define.html#ep-4">Lesson 4</a>. Break the problem into smaller, testable parts. Keep branches <strong>MECE</strong> — Mutually Exclusive (no overlap) and Collectively Exhaustive (no gaps).</p></blockquote>
+<p>Write the problem at the top, then branch into its parts. For a <em>time</em> problem, branch by stage; for a <em>defect</em> problem, branch by type or by where it's introduced.</p>
+<pre><code>[ PROBLEM: ____________________________ ]
+├── Branch 1: ____________________   measure: ______
+│     ├── sub: ____________________
+│     └── sub: ____________________
+├── Branch 2: ____________________   measure: ______
+├── Branch 3: ____________________   measure: ______
+└── Branch 4: ____________________   measure: ______</code></pre>
+<p><strong>MECE check:</strong> do the branches overlap? ☐ (fix it) · do they cover the whole problem? ☐ (add the missing one)</p>
+<p><strong>Measure each branch, then circle where the problem concentrates:</strong> ________________________________</p>
+<p>That circled branch is your <strong>scope</strong> — aim Module 3's root-cause tools there.</p>
+<h4>Worked example (a late order = sum of its stages)</h4>
+<pre><code>[ Order is late ]
+├── Time in ORDER ENTRY        (placed → released)
+├── Time in WAREHOUSE          (released → packed)
+├── Time waiting for CARRIER   (packed → collected)   ← most late time piled up here
+└── Time in TRANSIT            (collected → delivered)</code></pre>

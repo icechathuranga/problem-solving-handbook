@@ -1,0 +1,27 @@
+Lesson Sixteen. Choosing your approach, and the A three story.
+
+A beginner learns the tools. An expert knows which tool a problem actually needs — and when to use almost none. Two judgements make the difference: what kind of problem is this, and how do I tell its story so others act on it?
+
+First, match the method to the problem, using the Cynefin framework from Lesson Two. Its real power is as a sorting hat, before you choose a method. If the problem is clear — obvious cause and effect — don't over-think it; just apply the known best practice. If the printer's out of paper, add paper; you don't need a fishbone. If it's complicated — knowable with expertise — this is the home of everything in this course: define, understand, diagnose with the Five Whys, fishbone and Pareto, verify, and fix. Our late-orders case lived here. If it's complex — where cause is only clear in hindsight, like people, markets, and culture — the Five Whys will mislead you, because there isn't a single stable cause to find; instead you run safe-to-fail experiments, several small probes at once, and amplify what works. And if it's chaotic — a crisis, things on fire — stop analysing and act, to stabilise first, then move the problem into a calmer domain and solve it properly.
+
+The single most useful habit this gives you: when you catch yourself building an elaborate root-cause analysis of a messy human problem — morale, collaboration, why won't people adopt the new tool — stop. That's probably complex, not complicated. Experiment; don't diagnose.
+
+Now, a quick word on choosing among the named methods. They're all the same cycle, so choose by fit. P D C A, almost always — it's the universal engine. D M A I C, when the problem is measurable and data-rich, and you want statistical rigour. Eight D, for a recurring defect, often with a customer waiting and a supplier involved, where you need containment, rigour, and a paper trail. O O D A, for fast-moving situations where deciding quickly beats deciding perfectly. And A three — which isn't a rival method at all, but the one-page story you tell on top.
+
+So let's finish with the A three. Named after the paper size, and born at Toyota, it's a discipline disguised as a document. You fit the entire story of a problem onto a single sheet, left to right: background, why it matters; current state, the problem with its gap and a picture of the data; the goal, measurable, with a date; the analysis, your root cause shown with evidence; the countermeasures, the chosen fix and why; the plan, actions with owners and dates; and follow-up, the results, and how you'll sustain and check.
+
+The constraint is the point. One page forces you to separate what matters from what doesn't, to show data instead of asserting, and to connect cause to fix on the same sheet, so the logic is visible. If your story doesn't fit on one page, you don't yet understand it well enough. An A three is also the best teaching tool there is: it makes your thinking reviewable, so a mentor can see exactly where your logic is thin.
+
+And don't forget eight D's two signature ideas, useful on any problem: contain first — protect the customer today, while you fix the cause — and separate the root cause from the escape point, fixing both why it happened, and why it wasn't caught.
+
+For your exercise: sort your problem with Cynefin, and sanity-check that your chosen tools fit it. Then draft your whole project on one A three page. Where a box is thin, you've found the part of your thinking to strengthen.
+
+Now, three questions.
+
+One. Which Cynefin domain are this course's root-cause tools built for? ... Complicated — where cause and effect is knowable with digging.
+
+Two. How should you tackle a complex, messy human problem, instead of diagnosing it? ... Run small safe-to-fail experiments in parallel, and amplify what works.
+
+Three. Why does fitting the story on one A three page help? ... Because the constraint forces clarity — show data, separate signal from noise, and make the cause-to-fix logic visible and reviewable.
+
+One lesson to go: running a whole problem, end to end.

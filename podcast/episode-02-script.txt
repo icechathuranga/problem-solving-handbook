@@ -1,0 +1,33 @@
+Lesson Two. The problem-solving cycle, and a map of the methods.
+
+There are many famous problem-solving methods, and beginners often think they have to pick one and learn it like a religion. You don't. Underneath, they're all the same short loop, dressed in different words. Learn the loop once, and the methods become easy to read.
+
+Here's the loop this course uses — five plain steps. Step one, Define: what exactly is the problem, and how big is it? Step two, Understand: how does it really work today? Step three, Diagnose: what is the root cause? Step four, Solve: what change will fix the cause? And step five, Sustain: how do we keep it fixed?
+
+Two things make this a cycle, not a straight line. First, you often loop back — data in the diagnose step sends you back to re-define, and that's a sign of good thinking, not failure. Second, it never really ends: a problem solved becomes a new standard, which reveals the next problem. That spirit of never-quite-finished improvement has a Japanese name you'll meet again — kaizen, meaning "change for the better".
+
+Now the famous methods, each mapped onto that loop. First, P D C A — Plan, Do, Check, Act. It's the granddaddy, from the statistician Walter Shewhart, and made famous by Edwards Deming in post-war Japan. Deming actually preferred P D S A, with "Study" instead of "Check", to stress learning over inspection. It's the engine of solving and sustaining: plan a small change, do it, check what happened, act on what you learned.
+
+Next, D M A I C — Define, Measure, Analyze, Improve, Control. That's the backbone of Lean Six Sigma: our same five steps, with heavier use of statistics.
+
+Then eight D, the Eight Disciplines. It's a team method Ford published in nineteen eighty-seven for recurring quality problems. Its two signature moves: contain the problem first — stop the bleeding — and separate the root cause from the escape point, which is why nobody caught it.
+
+Then A three. It's not really a method; it's the discipline of telling the whole story — problem, analysis, cause, plan, results — on a single sheet of A three paper. It was born at Toyota, and it forces clarity.
+
+And O O D A — Observe, Orient, Decide, Act — a fast decision loop from the fighter pilot and strategist John Boyd, for when speed matters more than depth.
+
+And there's one tool that sits above all of them, because it tells you what kind of problem you even have. It's called the Cynefin framework — you say it roughly "kuh-nev-in" — created by Dave Snowden. It sorts situations into four kinds. Clear: obvious cause and effect, so just apply the known best practice. Complicated: knowable with expertise and digging — and this is where almost all of this course's tools shine. Complex: where cause is only visible in hindsight, so you must run small safe experiments instead of hunting one root cause. And chaotic: act first to stabilise, then investigate. The lesson here is powerful: the Five Whys is perfect for a complicated problem, and actively misleading for a complex one. Knowing the difference stops you using the right tool on the wrong problem.
+
+Don't memorise the acronyms. Just remember the loop — Define, Understand, Diagnose, Solve, Sustain — and that every method is a flavour of it.
+
+For your exercise: take the problem you wrote last time, and sort it with Cynefin. Is cause and effect obvious, knowable with digging, or only clear in hindsight? Most everyday work problems are "complicated", which is good news — the tools ahead are built for exactly those.
+
+Now, three quick questions.
+
+One. Name the five steps of the cycle. ... Define, Understand, Diagnose, Solve, Sustain.
+
+Two. What does the C in P D C A stand for, and what did Deming prefer instead? ... Check — and Deming preferred "Study", to stress learning over inspection.
+
+Three. Why does the kind of problem matter before you pick a tool? ... Because analytical tools like the Five Whys fit complicated problems; for complex ones you must experiment instead, or they'll mislead you.
+
+That's the foundations done. Next module: how to define a problem sharply enough to actually solve it.

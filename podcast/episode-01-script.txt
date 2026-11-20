@@ -1,0 +1,27 @@
+Lesson One. Why we jump to solutions, and what it costs.
+
+Here's a scene you know. A problem lands — "customers keep complaining their orders arrive late" — and within about thirty seconds, someone already has a solution. Tell the warehouse to work faster. Add a step to double-check every order. Send an apology email. The meeting ends, everyone feels productive, and three weeks later the orders are still late. Often they're worse, because now there's an extra checking step slowing things down.
+
+That reflex has a name: jumping to solutions. We leap from the symptom — the thing we see and feel — straight to a fix, and we skip the two steps that actually matter: understanding the problem, and finding its cause. It feels fast. It is almost always slow, because an unaimed fix usually misses.
+
+The alternative isn't to think forever. It's to be systematic: to follow a short, repeatable path from symptom, to root cause, to a fix you can prove works. That's the whole discipline.
+
+Let's be precise about three words. A symptom is what you notice — the complaint, the delay, the pain. "Orders are late" is a symptom. A root cause is the deepest reason the symptom keeps happening — the thing that, if you fix it, makes the symptom stop and stay stopped. And a countermeasure is a change aimed at a root cause. It's a deliberately humble word, from Toyota: not a heroic solution, just a measure taken against a specific cause. If you can't name the cause it counters, it isn't one.
+
+So why do we jump, when we know better? Because our minds are built for speed, not accuracy. A few traps do most of the damage. There's confirmation bias — we look for evidence that our first guess is right, and ignore evidence that it's wrong. There's anchoring — the first explanation said out loud sticks, and everything after is measured against it. There's action bias — doing something feels better than investigating, so we reward the fast fixer and distrust the person who says "let's look first". And there's treating the symptom — the apology email makes the complaint go quiet without touching why orders are late. The problem is now hidden, not solved.
+
+The cost of all this is real money and real trust. Every unaimed fix is effort spent, a process made more complicated, and a problem that comes back.
+
+So here's the one habit to take from this lesson. When a problem appears and you feel the pull to fix it, say to yourself: "That might be the answer. What's the question?" Then spend your first effort on understanding and diagnosis. The fix comes last, and it comes aimed.
+
+For your exercise: write down a real problem you have. Capture your very first instinct — the first fix that popped into your head — and set it aside. Then write three questions you'd need answered before you could trust any fix. You've just done the hardest thing in the course: you paused between symptom and solution.
+
+Now, three quick questions to check it stuck. I'll leave a pause after each.
+
+One. What does jumping to solutions skip? ... It skips understanding the problem and finding its cause — the middle of the path.
+
+Two. What's the difference between a symptom and a root cause? ... A symptom is what you notice; a root cause is the deepest reason it keeps happening.
+
+Three. Why is sending an apology email a risky response to late orders? ... Because it quiets the complaint without touching the cause, so the problem is hidden rather than solved.
+
+That's Lesson One. Next, the map: the one cycle that sits underneath every problem-solving method.

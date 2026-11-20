@@ -1,0 +1,27 @@
+Lesson Five. Go and see: map the process as it really is.
+
+There's a word at the heart of the Toyota approach: gemba, Japanese for "the real place". The principle is "go to the gemba" — go to where the work actually happens, and watch it with your own eyes, rather than theorising from a meeting room. It sounds obvious. It is astonishingly rare. And almost every experienced problem solver will tell you the biggest surprises of their career came from finally going to look.
+
+Why the gap between the imagined process and the real one? Because the official process is what should happen. The real process is full of quiet workarounds people invented to get through the day — the sticky note on the monitor, the "oh, we always skip that field", the second spreadsheet nobody mentions. Those workarounds are often where your problem lives, and they're invisible from a desk.
+
+So the first tool of understanding is your own attention. Go and watch an order actually get processed. Follow one from click to doorstep if you can. And ask the people doing the work — not "why are you slow?", but "show me how this really works, including the annoying bits". Treat them as the experts they are. You're not there to judge. You're there to see.
+
+As you watch, capture what you see as a process map — a simple picture of the steps, in order. Keep it honest: map the process as it is, workarounds and all, not the tidy version in the handbook.
+
+For our example, a first pass might go like this. A customer places an order. It sits in a queue until a batch release — and orders are only released to the warehouse three times a day. The warehouse picks the items, unless something's out of stock, in which case it's back-ordered. They pack and print the label. Then the order waits on the dock for the carrier — who collects just once a day, around five in the afternoon. Then transit. Then delivered.
+
+Even this rough map earns its keep. Two things jump out that no meeting-room debate would have surfaced. Orders are released to the warehouse only three times a day, so an order can sit for hours before anyone even starts it. And the carrier collects just once, at five, so anything packed at five-oh-five waits about twenty-four hours. An express order placed at four in the afternoon could miss both — exactly the pattern our Is / Is-Not analysis flagged last lesson.
+
+Two quick things to mark on any process map. First, value-add versus wait. Most of the elapsed time in a slow process is waiting, not working. Marking the waits usually shows the problem isn't that people are slow — it's that work sits idle between steps. And second, hand-offs — every time work passes from one person or system to another. Hand-offs are where things get dropped, delayed, and garbled. Count them; they're prime suspects.
+
+For your exercise: go and watch your process at least once, start to finish, in person if you possibly can. Draw the real steps in order. Mark every wait with a clock, and every hand-off with an arrow and a name. You'll almost certainly map a step you didn't know existed.
+
+Now, three quick questions.
+
+One. What does "go to the gemba" mean, and why does it matter? ... Go to where the work really happens and watch it — because the real process, with its workarounds, differs from the imagined one.
+
+Two. In a slow process, where does most of the elapsed time usually go? ... Into waiting between steps, not into the work itself.
+
+Three. Why pay special attention to hand-offs? ... Because work passing between people or systems is where things get delayed, dropped, or garbled.
+
+Next: gathering simple data that tells the truth.

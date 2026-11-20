@@ -1,0 +1,29 @@
+Lesson Ten. Verify the cause — don't just believe it.
+
+Here is the step that separates a real problem solver from a confident guesser. You have a suspected root cause. Before you spend money fixing it, prove it. The single most expensive mistake in problem solving is to fall in love with a plausible cause, and build an elaborate fix for something that wasn't actually the problem.
+
+Verifying doesn't mean a statistics degree. It means forcing the suspected cause to earn its conviction, three ways.
+
+First, check it against the data you already have. A true cause leaves fingerprints. If "missed the four p.m. cut-off" is really the driver, then late orders should cluster in the afternoon, express should be hit harder than standard, and the lateness should be roughly a whole day — because you missed a daily collection — not random minutes. So go back to your stratified data and ask: does the evidence fit the theory? Ours did: afternoon, express, about twenty-four hours. If it hadn't, the theory would be dead, cheaply. This is the heart of it: a cause that doesn't match the pattern is not your cause.
+
+Second, turn it off and on — the honest test. The strongest everyday proof is to change the suspected cause and watch the effect move. If you can, run a tiny safe test: for one afternoon, flag and hand-carry the express orders to the dock before five, and see whether those orders arrive on time. If removing the cause removes the problem — and it comes back when you stop — you've as good as proven it. That's a mini-experiment, and it's exactly the "Do" of the P D C A cycle you'll meet soon.
+
+Third, for bigger or safety-related problems, build the logic explicitly with a fault tree. You put the problem at the top, and below it the combinations of causes that could produce it, joined by AND gates, where all are needed, and OR gates, where any one is enough. It's the rigorous cousin of the fishbone: where the fishbone lists possibilities, the fault tree states exactly how they'd have to combine — which makes it easy to see which branch to test.
+
+Now, two traps that ambush people here. One is confirmation bias, again: once you have a favourite cause, you'll unconsciously seek evidence for it. Counter it deliberately — ask "what would I expect to see if this were not the cause?", and go look for that. A theory you've genuinely tried to disprove, and couldn't, is worth ten you only tried to confirm. The other trap: correlation isn't causation. Two things moving together doesn't mean one causes the other. Late orders rose when the new website launched — but maybe both were caused by the seasonal rush. The turn-it-off test is what tells correlation and causation apart.
+
+One last idea, borrowed from eight D, that makes your fix twice as strong. For any failure, ask two questions, not one. Why did it happen? — that's the root cause. And why didn't we catch it? — that's the escape point. Our orders were late because express had no priority — that's the root cause. And nobody noticed the slide for weeks, because there was no on-time dashboard — that's the escape point. A complete fix addresses both: change the release rules, and put a daily on-time number on a screen, so if it ever slips again, you'll know in a day, not a quarter.
+
+So here's the gate for leaving diagnosis. You may move on to designing a fix only when you can finish this sentence, with evidence behind it: "The problem is caused mainly by blank, and here's how I know: blank." If that second blank is a feeling, you're not done. Go verify.
+
+For your exercise: take your top suspect, write that sentence, and try to fill the second blank with real evidence. Then design the smallest safe turn-it-off test you could run this week. And name your problem's escape point.
+
+Now, three questions.
+
+One. What's the strongest everyday way to prove a cause? ... Change or remove the suspected cause, and see whether the problem goes away — and returns when you stop.
+
+Two. How do you fight confirmation bias when verifying? ... Ask what you'd see if it were not the cause, and go look for that disproving evidence.
+
+Three. What is an escape point, and why address it? ... It's why the problem wasn't caught; fixing it means a recurrence is spotted fast, not months later.
+
+That's the heart of the course. Next module: turning a verified cause into a chosen, de-risked fix.

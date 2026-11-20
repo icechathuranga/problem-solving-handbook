@@ -1,0 +1,29 @@
+Lesson Four. Sharpen and scope it: Is / Is-Not, and logic trees.
+
+You have a measured problem. Before hunting causes, do two cheap things that save enormous time: find the problem's edges, and break it into parts.
+
+First, Is / Is-Not analysis. This gem comes from Charles Kepner and Benjamin Tregoe, whose nineteen sixty-five book, The Rational Manager, made it famous. The idea is beautifully simple: a cause has to explain not just where the problem is, but also where it is not. So you lay the two side by side.
+
+Take our late orders. Where is the problem? On express, next-day orders. Where is it not? On standard, three-to-five-day orders. When is it? On orders placed after about four in the afternoon, and especially on Mondays. When is it not? On morning orders, and mid-week orders.
+
+Look what that just did. The problem isn't "orders are late". It's "express orders, placed late in the day, especially Mondays, are late". That pattern is a giant arrow pointing at causes. Any real cause must explain why express and not standard, why late afternoon and not morning, why Mondays. "The warehouse is careless" explains none of that, and is quietly eliminated. A same-day cut-off that express orders miss after four o'clock explains all of it. You haven't proven anything yet — but you've aimed the whole investigation, for the price of one table. That's the power of Is-Not: it kills theories cheaply.
+
+The second move is the logic tree, sometimes called an issue tree. You break the problem into pieces you can test one at a time. For a late order, the total time is simply the sum of its stages. There's time in order entry, from placed to released to the warehouse. Time in the warehouse, from released to picked and packed. Time waiting for the carrier, from packed to collected. And time in transit, from collected to delivered.
+
+Now you have four measurable buckets instead of one fog. Measure each, and the late time will pile up in one or two of them — and that's where you'll aim your root-cause tools next.
+
+A good tree is what consultants call MECE — mutually exclusive, and collectively exhaustive. That sounds academic, but in practice it just means no double-counting, and no gaps — which is exactly what you want when you're dividing a problem to conquer it.
+
+So: Is / Is-Not narrows where to look. The logic tree breaks the problem into parts to measure. Together they turn one big vague problem into a few small sharp ones — and small sharp problems have findable causes.
+
+For your exercise: fill all four dimensions of an Is / Is-Not table for your problem — and don't skip the Is-Not column, because that's the one that teaches you. Then break your problem into three to five clean branches, and circle the one or two you most suspect hold the time, or the errors.
+
+Now, three quick questions.
+
+One. What makes the Is-Not column so useful? ... A true cause must explain where the problem isn't, too — so Is-Not lets you eliminate candidate causes cheaply.
+
+Two. What does MECE stand for, and why does it matter? ... Mutually exclusive, collectively exhaustive — no overlaps and no gaps, so you divide the problem cleanly.
+
+Three. Is / Is-Not shows the problem hits express but not standard orders. What have you learned? ... That the cause must be something specific to express handling — general "everyone's slow" causes are ruled out.
+
+Next module: go and see how the work really flows, and gather just enough data to stop guessing.

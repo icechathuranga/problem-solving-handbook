@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Pareto · Systematic Problem Solving</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a><header class="bar"><div class="wrap bar-in"><a class="brand" href="../index.html"><span class="belt"></span><span class="label"><b>SPS</b> Problem Solving</span></a><div class="bar-prog"><div class="track"><div class="fill" id="fill"></div></div><div class="prog-txt" id="progTxt">0 / 17 lessons</div></div><details class="nav"><summary>☰ Contents</summary><div class="nav-menu"><h5>Course</h5><a href="../index.html">Home / curriculum</a><a href="../podcast.html">🎧 Podcast (audio)</a><h5>Lessons</h5><a href="../lessons/00-foundations.html">0 · Foundations</a><a href="../lessons/01-define.html">1 · Define the Problem</a><a href="../lessons/02-understand.html">2 · Understand the Situation</a><a href="../lessons/03-root-cause.html">3 · Find the Root Cause</a><a href="../lessons/04-solve.html">4 · Solve</a><a href="../lessons/05-implement.html">5 · Implement & Sustain</a><a href="../lessons/06-master.html">6 · Master It</a><h5>Templates</h5><a href="../tools/problem-statement.html">Problem Statement</a><a href="../tools/is-is-not.html">Is / Is-Not</a><a href="../tools/logic-tree.html">Logic Tree</a><a href="../tools/5-whys.html">5 Whys</a><a href="../tools/fishbone.html">Fishbone</a><a href="../tools/pareto.html">Pareto</a><a href="../tools/decision-matrix.html">Decision Matrix</a><a href="../tools/impact-effort.html">Impact / Effort</a><a href="../tools/pdca.html">PDCA Plan</a><a href="../tools/a3.html">A3 One-Pager</a><h5>Reference</h5><a href="../reference/roadmap.html">The Roadmap</a><a href="../reference/method-map.html">Method Map</a><a href="../reference/rca-toolkit.html">Root-Cause Toolkit</a><a href="../reference/cognitive-traps.html">Cognitive Traps</a><a href="../reference/glossary.html">Glossary</a><a href="../reference/resources.html">Resources</a><a href="../reference/datasets.html">Practice Datasets</a></div></details><button class="icon-btn" id="theme" title="Toggle light / dark" aria-label="Toggle theme">◐</button></div></header>
+<main class="wrap" id="main"><article class="prose"><a class="lead-back" href="../index.html">← Course home</a>
+<h1>Pareto Analysis — [your problem]</h1>
+<blockquote><p>Covered in <a href="../lessons/03-root-cause.html#ep-9">Lesson 9</a>. Find the "vital few" causes behind most of the problem. <strong>Steps:</strong> 1) count each cause · 2) sort descending · 3) add a running cumulative % · 4) read off the few that make up ~80%.</p></blockquote>
+<div class="table-wrap"><table><thead><tr><th>Cause / category</th><th>Count (or cost)</th><th>% of total</th><th>Cumulative %</th></tr></thead><tbody>
+<tr><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td></tr>
+<tr><td><strong>Total</strong></td><td></td><td>100%</td><td>—</td></tr>
+</tbody></table></div>
+<p><strong>The vital few (the causes that reach ~80%):</strong> ________________________________</p>
+<h3>Do it twice</h3>
+<p>Once by <strong>count</strong> (what's most frequent) and once by <strong>cost / days-late</strong> (what hurts most). If the top of the list changes, that difference is the insight — a rare cause can do the most damage.</p>
+<p><strong>Spreadsheet tip:</strong> sort the count column descending; cumulative % in row <em>n</em> = (sum of counts down to <em>n</em>) ÷ grand total. A combo chart (bars = count, line = cumulative %) draws the classic Pareto.</p>
+<h4>Worked example — late-order reasons (<code>datasets/late-delivery-reasons.csv</code>)</h4>
+<div class="table-wrap"><table><thead><tr><th>Reason</th><th>Count</th><th>Cum %</th></tr></thead><tbody>
+<tr><td>Missed 4pm carrier cut-off</td><td>94</td><td>50%</td></tr>
+<tr><td>Out of stock / back-ordered</td><td>52</td><td>78% ← <strong>top two = 78%</strong></td></tr>
+<tr><td>Address / payment query</td><td>18</td><td>88%</td></tr>
+<tr><td>Carrier transit delay</td><td>14</td><td>95%</td></tr>
+<tr><td>Pick/pack error</td><td>9</td><td>100%</td></tr>
+</tbody></table></div>
+<p>Two causes drive nearly four of every five late orders — aim there, not at the 5% pick/pack errors.</p>
+</article></main>
+<footer><div class="wrap"><p>Systematic Problem Solving — A self-study course in systematic problem solving. Work through one lesson at a time; your progress saves in this browser. <a href="../index.html">Back to the curriculum</a>.</p></div></footer>
+<script src="../assets/curriculum.js"></script>
+<script>window.SPS_PAGE={"href": "tools/pareto.html", "title": "Pareto"};</script>
+<script src="../assets/app.js"></script>
+</body>
+</html>

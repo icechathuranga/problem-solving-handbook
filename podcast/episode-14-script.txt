@@ -1,0 +1,27 @@
+Lesson Fourteen. Plan, pilot, do: P D C A in action.
+
+The temptation, once you've chosen a fix, is to roll it out everywhere at once — big announcement, new process, done. Resist it. A full rollout of an unproven fix is a big bet with no safety net. If the fix has a flaw, and it usually has at least one, you've now spread that flaw across the whole operation, and made things worse at scale.
+
+Instead, run the fix as a P D C A cycle — the Plan, Do, Check, Act loop — starting with a small, safe pilot.
+
+Plan. Be specific about the test. A good plan answers: what exactly will we change, where, and for how long; who does what; and, crucially, what do we predict will happen, and how will we measure it? Writing the prediction down first is what turns "trying something" into an experiment. For us: "For two weeks, the system will auto-flag express orders for priority picking, in the main warehouse only. We predict express on-time will rise from about seventy percent to ninety percent or better. We'll measure daily, from the dispatch log."
+
+Do. Run the pilot on a small slice — one warehouse, one team, one fortnight. Keep it small enough that if it goes wrong, little harm is done, and you can stop easily. Watch it closely, and write down what actually happens, including the surprises and the things that annoyed people. Those are data, not noise.
+
+Check. Compare what happened to what you predicted. Did the number move, and by how much? Did removing this cause remove the problem? And did anything else get worse — did prioritising express quietly delay standard orders? This honest look is the step people skip, and skipping it is how organisations "implement solutions" for years without ever checking whether they worked.
+
+Act. Based on the check, do one of three things. Adopt: it worked, so standardise and scale it. Adapt: it mostly worked, so tweak it and run another cycle. Or abandon: it didn't work, and you've learned that cheaply, on a small pilot, instead of expensively across the whole business. Then loop. Each turn of P D C A makes the fix a little better. That's kaizen in motion.
+
+A quick word on the action plan that carries all this. Keep it embarrassingly concrete: a short list of actions, each with a single named owner, and a due date. "The team will improve handovers" is not an action — nobody owns it, and nothing will happen. "Priya configures the express priority flag by Friday" is. Vague actions with no owner are where improvement goes to die.
+
+For your exercise: plan a pilot of your chosen fix — the change, the small slice, the duration, and your measured prediction. List the actions, with an owner and date for each. And if you can, actually run it. A real two-week pilot teaches more than any amount of planning.
+
+Now, three questions.
+
+One. Why pilot small, instead of rolling out everywhere at once? ... Because if the fix is flawed, a small pilot limits the harm and lets you learn cheaply; a full rollout spreads the flaw.
+
+Two. What makes a pilot an experiment, rather than just trying something? ... Writing down a measurable prediction beforehand, then checking the result against it.
+
+Three. Name the three choices at the Act step. ... Adopt, adapt, or abandon.
+
+Next: how to make the fix stick.

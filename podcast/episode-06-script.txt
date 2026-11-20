@@ -1,0 +1,25 @@
+Lesson Six. Get the facts: simple data that tells the truth.
+
+You don't need statistics to be data-driven. You need a few honest numbers that replace "I feel like Mondays are bad" with "Mondays are bad, here's the count". Three humble tools do most of the work, and none needs more than a spreadsheet.
+
+First, the check sheet. It's the simplest data tool there is: a tally. Decide what you want to count, and the categories, then make a mark each time one happens. Want to know why orders are late? For two weeks, every time an order misses its date, tick the reason. When we did that, the counts came out like this: ninety-four orders missed the four p.m. carrier cut-off. Fifty-two were out of stock, or back-ordered. Eighteen were held by an address or payment query. Fourteen were carrier delays in transit. And nine were pick-or-pack errors that had to be redone. That little tally is gold — we'll turn it into a Pareto chart in a couple of lessons.
+
+Second, and this is the single most useful data idea for a beginner: stratification. It just means splitting the data into meaningful groups, and comparing them. An average hides everything; a stratified average reveals. "Average delivery time is three point one days" tells you nothing. So split it. By order type: standard is two point eight days, but express is three point four days — express is slower than standard, which is a scandal, and a huge clue. By day placed: midweek is fine, but Friday and Monday orders are much worse. By item: in-stock items are fine, but back-ordered items drag out the tail. Each split that shows a big difference between groups is pointing at a cause. So when someone hands you an average, your reflex should be: "averaged over what? Split it."
+
+Third, the run chart. Plot your measure over time — date along the bottom, value up the side, dots joined by a line. It answers questions an average can't. Is it getting worse, or better? Is there a trend, a cycle — those Mondays — or a sudden step-change on a particular date? A run chart of weekly on-time percentage would likely show the drop beginning right when something changed — a new carrier contract, a system update, a staffing cut. That date is a lead worth chasing.
+
+One crucial discipline before you count anything: the operational definition. Agree exactly what you're counting. When is an order "late" — later than promised, or later than dispatched? Does the clock start at order, or at payment? If two people would tally the same order differently, your data is just noise. Nail the definition first. It's boring, and it's essential.
+
+And that's enough data. You're not trying to prove things to three decimal places. You're trying to replace opinions with counts, and to find the groups and the moments where the problem concentrates. With a check sheet, a stratification, and a run chart, you now know roughly where and when the problem lives. Time to find out why.
+
+For your exercise: pick the one measure at the heart of your problem, and write its operational definition in a single sentence. Then do one stratification — split your data by an obvious group, and compare. Did a big difference jump out?
+
+Now, three quick questions.
+
+One. Why is a single average often misleading? ... Because it hides differences between groups; stratifying reveals where the problem really concentrates.
+
+Two. What can a run chart show that a single number can't? ... Trends, cycles, and sudden step-changes over time — including when a problem started.
+
+Three. Why agree an operational definition before counting? ... So everyone counts the same thing the same way; otherwise the data is inconsistent and untrustworthy.
+
+Next module is the heart of the course: finding the root cause.

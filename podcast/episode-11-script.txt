@@ -1,0 +1,25 @@
+Lesson Eleven. Generate options: diverge before you converge.
+
+Only now, with a verified root cause, do you earn the right to design a fix. And there's a craft to it. The commonest failure in solving is to take the first idea that works. It's rarely the best — just the fastest to mind.
+
+So good problem solvers deliberately split the work into two phases that must not mix. First, diverge: generate many options, and judge none of them. Then, converge: evaluate, and choose. Mixing them is fatal — the moment you start criticising ideas, people stop offering them, and you're back to the first-idea trap.
+
+Start by reframing the cause as an open invitation. Our verified cause was "express orders have no priority in release". Phrase the challenge as a "how might we" question: "how might we make sure every express order reaches the dock before the carrier cut-off?" That little phrase has a big effect — it's optimistic, because we might; collaborative, because it's we; and open, because it invites many answers.
+
+Now, brainstorming that actually works. Group brainstorming has a bad reputation, deservedly, because it's usually done badly — the loudest person anchors everyone, and quiet ideas die. Fix it with structure. First, go silent: everyone writes ideas alone for five minutes before anyone speaks. This is called brainwriting, and it doubles the number and variety of ideas, because nobody's anchored by the first thing said. Second, go for quantity over quality, at first — aim for a daft number, twenty or thirty ideas; bad ideas spark good ones, and no judging is allowed yet, not even a wince. And third, build on others: "yes, and", not "no, but".
+
+When ideas dry up, reach for SCAMPER — a checklist of seven prompts to break you out of the obvious. The letters stand for Substitute, Combine, Adapt, Modify, Put to another use, Eliminate, and Reverse. For our cut-off problem: Eliminate the batch release, and send express orders through instantly. Reverse the flow, and pull express to the front of the queue. Substitute the carrier schedule, with a second, later collection. Combine roles, so one person owns express end to end. Each prompt pries loose an option you wouldn't have reached by staring harder.
+
+One crucial distinction as ideas appear. A countermeasure addresses the root cause. A band-aid just hides the symptom. "Email customers an apology" is a band-aid. "Automatically prioritise express orders at release" is a countermeasure. Band-aids aren't worthless — sometimes you need one to stop the bleeding today, while you build the real fix — but never mistake one for the other, and never stop at the band-aid.
+
+For your exercise: turn your verified cause into a "how might we" question. Set a timer, and brainwrite at least fifteen options alone before judging any. If you dry up, run SCAMPER's seven prompts. Then tag each idea as a countermeasure or a band-aid — you should have several real countermeasures to choose between next time.
+
+Now, three questions.
+
+One. Why keep diverge and converge strictly separate? ... Because judging ideas while generating them shuts down the flow; you end up with the first idea, not the best.
+
+Two. What does brainwriting fix about normal brainstorming? ... Anchoring and groupthink — writing silently first produces more, and more varied, ideas.
+
+Three. What's the difference between a countermeasure and a band-aid? ... A countermeasure addresses the root cause; a band-aid only hides the symptom.
+
+Next: how to choose, with decision matrices and trade-offs.

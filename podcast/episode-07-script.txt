@@ -1,0 +1,25 @@
+Lesson Seven. The Five Whys, done properly.
+
+The Five Whys is the simplest root-cause tool there is, and one of the most powerful. You start at the symptom, and ask "why?". Then you ask "why?" of the answer. And again, usually about five times, until you reach a cause you can actually act on. It was developed within Toyota — associated with the founder, Sakichi Toyoda, and formalised by Taiichi Ohno as part of the Toyota Production System. Ohno called it the basis of Toyota's scientific approach: keep asking why until the real mechanism shows itself.
+
+Here it is on our problem. Express orders are delivered late. Why? Because many miss the carrier's five p.m. collection. Why do they miss it? Because they aren't packed until the next morning. Why aren't they packed in time? Because the warehouse doesn't know a rush order has arrived — it's just sitting in the normal queue. Why doesn't the warehouse know? Because the system releases all orders in one batch, three times a day, with no priority flag. And why is there no priority flag? Because when express shipping was launched, the order-release rules were never updated to treat it differently.
+
+Look how far that travelled — from "orders are late", a symptom you can only apologise for, to "the release rules were never updated for express", a cause you can change on Monday. That journey, from a symptom nobody can act on to a cause somebody can, is the whole point.
+
+How do you know when to stop? Two signals. You've reached a root cause when, one, fixing it would plausibly stop the problem returning, and two, it's within your power to change — a process, a rule, a design, not "human nature" or "the weather". If your last why lands on "because someone was careless", you haven't finished: ask why the process allowed the carelessness. Good problem solving blames systems, not people, because you can redesign a system.
+
+Now, the famous teaching story. It's usually told about the Jefferson Memorial in Washington, whose stonework was deteriorating. Why? It was being cleaned too often. Why so often? Bird droppings. Why so many birds? They came for the spiders. Why the spiders? They came for the midges. Why the midges? They swarmed at dusk, drawn to the lights switched on early. So the fix wasn't more cleaning, or fewer birds — it was to turn the lights on later. One cheap change at the root. Now, in honesty, that story is partly folklore — the details vary between tellings. Treat it as a teaching story, not a documented case. The method is sound; the anecdote is just a mnemonic.
+
+Because the Five Whys is only as good as the thinking behind it, watch for five traps. One, it becomes opinion, not fact — each "because" is a hypothesis, so check it against data where you can. Two, it stops too early, at a symptom dressed as a cause. Three, it stops at a person, when you should ask why the process relied on that person. Four, it assumes a single cause, when real problems often have several on different branches. And five, it follows the wrong first branch, so five whys later you've deeply explained something that barely matters. The fix for all five is the same: the Five Whys proposes; data disposes.
+
+For your exercise: run the Five Whys on your problem. Beside each "because", write how you'd check it — a number, a record, a person to ask. Mark any why that's currently just a guess with a question mark. Those question marks are your verification to-do list.
+
+Now, three questions.
+
+One. How do you know you've reached a root cause? ... Fixing it would plausibly stop recurrence, and it's within your power to change.
+
+Two. Your last why is "the operator was careless". What should you do? ... Keep going — ask why the process let carelessness cause the failure, and fix the system.
+
+Three. What single habit defuses most Five Whys traps? ... Verifying each "because" against data, instead of chaining guesses.
+
+Next: the fishbone diagram.

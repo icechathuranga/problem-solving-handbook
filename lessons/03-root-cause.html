@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Find the Root Cause · Systematic Problem Solving</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a><header class="bar"><div class="wrap bar-in"><a class="brand" href="../index.html"><span class="belt"></span><span class="label"><b>SPS</b> Problem Solving</span></a><div class="bar-prog"><div class="track"><div class="fill" id="fill"></div></div><div class="prog-txt" id="progTxt">0 / 17 lessons</div></div><details class="nav"><summary>☰ Contents</summary><div class="nav-menu"><h5>Course</h5><a href="../index.html">Home / curriculum</a><a href="../podcast.html">🎧 Podcast (audio)</a><h5>Lessons</h5><a href="../lessons/00-foundations.html">0 · Foundations</a><a href="../lessons/01-define.html">1 · Define the Problem</a><a href="../lessons/02-understand.html">2 · Understand the Situation</a><a href="../lessons/03-root-cause.html">3 · Find the Root Cause</a><a href="../lessons/04-solve.html">4 · Solve</a><a href="../lessons/05-implement.html">5 · Implement & Sustain</a><a href="../lessons/06-master.html">6 · Master It</a><h5>Templates</h5><a href="../tools/problem-statement.html">Problem Statement</a><a href="../tools/is-is-not.html">Is / Is-Not</a><a href="../tools/logic-tree.html">Logic Tree</a><a href="../tools/5-whys.html">5 Whys</a><a href="../tools/fishbone.html">Fishbone</a><a href="../tools/pareto.html">Pareto</a><a href="../tools/decision-matrix.html">Decision Matrix</a><a href="../tools/impact-effort.html">Impact / Effort</a><a href="../tools/pdca.html">PDCA Plan</a><a href="../tools/a3.html">A3 One-Pager</a><h5>Reference</h5><a href="../reference/roadmap.html">The Roadmap</a><a href="../reference/method-map.html">Method Map</a><a href="../reference/rca-toolkit.html">Root-Cause Toolkit</a><a href="../reference/cognitive-traps.html">Cognitive Traps</a><a href="../reference/glossary.html">Glossary</a><a href="../reference/resources.html">Resources</a><a href="../reference/datasets.html">Practice Datasets</a></div></details><button class="icon-btn" id="theme" title="Toggle light / dark" aria-label="Toggle theme">◐</button></div></header>
+<main class="wrap" id="main"><article class="prose"><a class="lead-back" href="../index.html">← Course home</a>
+<h1>Module 3 · Find the Root Cause (Lessons 7–10)</h1>
+<p>This is the heart of problem solving, and the part everyone skips. You have a sharp, measured, well-understood problem. Now: <em>why</em> does it happen? Four lessons — the 5 Whys, the fishbone diagram, Pareto, and the discipline that separates real problem solvers from guessers: <strong>verifying</strong> a cause instead of merely believing it.</p>
+<hr>
+
+<div class="ep-head" id="ep-7"><h2>Lesson 7 — The 5 Whys, done properly</h2><label class="ep-check"><input type="checkbox" class="cb week-cb" data-week="7" aria-label="Mark Lesson 7 complete"> Mark Lesson 7 complete</label></div>
+<div class="audio-block"><span class="audio-label">🎧 Listen to this episode</span><audio controls preload="metadata" src="../podcast/episode-07.mp3"></audio></div>
+<h3>Listen / read</h3>
+<p>The <strong>5 Whys</strong> is the simplest root-cause tool there is, and one of the most powerful. You start at the symptom and ask "why?" — then ask "why?" of the answer, and again, usually about five times, until you reach a cause you can actually act on. It was developed within Toyota; the method is associated with the founder <strong>Sakichi Toyoda</strong> and was formalised by <strong>Taiichi Ohno</strong> as part of the Toyota Production System. Ohno called it the basis of Toyota's scientific approach: keep asking why until the real mechanism shows itself.</p>
+<p>Here it is on our worked problem:</p>
+<ul>
+<li><em>Express orders are delivered late.</em> Why? <details class="answer"><summary>Show the chain</summary><div class="ans">Because many miss the carrier's 5pm collection.</div></details></li>
+<li>Why do they miss it? <details class="answer"><summary>Next</summary><div class="ans">Because they aren't packed until the next morning.</div></details></li>
+<li>Why aren't they packed in time? <details class="answer"><summary>Next</summary><div class="ans">Because the warehouse doesn't know a rush order has arrived — it's just in the normal queue.</div></details></li>
+<li>Why doesn't the warehouse know? <details class="answer"><summary>Next</summary><div class="ans">Because the system releases all orders in one batch three times a day, with no priority flag.</div></details></li>
+<li>Why is there no priority flag? <details class="answer"><summary>Root cause</summary><div class="ans">Because when express shipping was launched, the order-release rules were never updated to treat it differently. ← <strong>a root cause you can actually fix</strong>.</div></details></li>
+</ul>
+<p>Look at how far that travelled: from "orders are late" (a symptom you can only apologise for) to "the release rules were never updated for express" (a cause you can change on Monday). That journey — from a symptom nobody can act on to a cause somebody can — is the whole point.</p>
+<p>How do you know when to stop? Two signals. You've reached a root cause when (a) fixing it would plausibly stop the problem returning, and (b) it's within your power to change — a process, a rule, a design, not "human nature" or "the weather". If your last "why" lands on "because someone was careless", you haven't finished: ask why the process <em>allowed</em> the carelessness. Good problem solving blames systems, not people, because you can redesign a system.</p>
+<h4>A famous illustration — and a word of honesty about it</h4>
+<p>The classic teaching story of the 5 Whys concerns a memorial in Washington, D.C. — usually told about the <strong>Jefferson Memorial</strong> — whose stonework was deteriorating. <em>Why?</em> It was being cleaned too often. <em>Why so often?</em> Bird droppings. <em>Why so many birds?</em> They came for the spiders. <em>Why the spiders?</em> They came for the midges. <em>Why the midges?</em> They swarmed at dusk, drawn to the lights that were switched on early. The countermeasure wasn't more cleaning or fewer birds — it was to turn the lights on later. One cheap change at the root, instead of endlessly fighting the symptom.</p>
+<p>It's a wonderful illustration of the <em>method</em>. In honesty, it's also partly folklore — the details vary between tellings (some say the Lincoln Memorial), and the specifics are debated. Treat it as a teaching story, not a documented case. The method is sound; the anecdote is a mnemonic.</p>
+<h4>The five traps (why it can become “5 opinions”)</h4>
+<p>The 5 Whys is only as good as the thinking behind it. Beginners hit the same five traps:</p>
+<ol>
+<li><strong>It becomes opinion, not fact.</strong> Each "because" is a hypothesis. If you can, check it against the data from Module 2 before building the next why on top of it. An unverified chain is a tower of guesses.</li>
+<li><strong>It stops too early</strong> — at a symptom dressed as a cause ("because we're understaffed") when another why or two would reach the real mechanism.</li>
+<li><strong>It stops at a person.</strong> "Because Sam forgot." Ask why the process relied on Sam remembering. Fix the system.</li>
+<li><strong>It assumes one single cause.</strong> Real problems often have several contributing causes on <em>different branches</em>. One "why" chain follows one path; you may need several (which is exactly what the fishbone, next lesson, is for).</li>
+<li><strong>It follows the wrong first branch.</strong> If your first "why" picks a minor contributor, five whys later you've deeply explained something that barely matters. Use your data to pick a first branch that actually carries the problem.</li>
+</ol>
+<blockquote class="amber"><p>The fix for all five traps is the same: <strong>the 5 Whys proposes; data disposes.</strong> Use it to generate a credible chain, then verify the chain (Lesson 10). Never ship a fix on the strength of an unchecked "because".</p></blockquote>
+<h3>Key terms</h3>
+<ul>
+<li><strong>5 Whys</strong> — repeatedly asking “why” to drill from symptom to an actionable root cause (Toyota / Ohno).</li>
+<li><strong>Actionable root cause</strong> — a cause within your power to change, whose fix would stop the problem returning.</li>
+<li><strong>Blame the system, not the person</strong> — when a “why” lands on a person, ask why the process allowed it.</li>
+<li><strong>“5 opinions” trap</strong> — an unverified why-chain that’s really a stack of guesses.</li>
+</ul>
+<h3>Do this (30 min)</h3>
+<p>Open the <a href="../tools/5-whys.html">5 Whys template</a> and run it on your problem. For each "because", write beside it how you'd <em>check</em> it — a number, a record, a person to ask. Mark any why that's currently just a guess with a "?". Those question marks are your verification to-do list.</p>
+<h3>Self-check</h3>
+<ol>
+<li><strong>How do you know you’ve reached a root cause?</strong> <details class="answer"><summary>Show answer</summary><div class="ans">Fixing it would plausibly stop the problem recurring, and it’s within your power to change (a process/rule/design).</div></details></li>
+<li><strong>Your last “why” is “because the operator was careless”. What should you do?</strong> <details class="answer"><summary>Show answer</summary><div class="ans">Keep going — ask why the process let carelessness cause the failure, and fix the system.</div></details></li>
+<li><strong>What single habit defuses most 5-Whys traps?</strong> <details class="answer"><summary>Show answer</summary><div class="ans">Verify each “because” against data instead of chaining guesses.</div></details></li>
+</ol>
+<hr>
+
+<div class="ep-head" id="ep-8"><h2>Lesson 8 — The Fishbone (Ishikawa) diagram</h2><label class="ep-check"><input type="checkbox" class="cb week-cb" data-week="8" aria-label="Mark Lesson 8 complete"> Mark Lesson 8 complete</label></div>
+<div class="audio-block"><span class="audio-label">🎧 Listen to this episode</span><audio controls preload="metadata" src="../podcast/episode-08.mp3"></audio></div>
+<h3>Listen / read</h3>
+<p>The 5 Whys follows <em>one</em> trail. But most real problems have several contributing causes, scattered across different parts of the work. The <strong>fishbone diagram</strong> — also called the <strong>Ishikawa diagram</strong> (after Kaoru Ishikawa, who developed it in the 1960s) or the <strong>cause-and-effect diagram</strong> — is the tool for seeing them all at once, so you don't fix one trail and miss the others.</p>
+<p>It's drawn like a fish skeleton. The problem is the head on the right. A horizontal "spine" runs to it. Off the spine branch several big "bones", each a <strong>category</strong> of cause, and off each bone you hang the specific possible causes. Here it is for our express-delivery problem:</p>
+<figure class="fig"><div class="fig-wrap"><svg class="diagram" viewBox="0 0 660 360" role="img" aria-label="Fishbone diagram for late express orders, with six cause categories: Process, Systems, Measurement, People, Suppliers and Policy.">
+  <!-- spine -->
+  <line class="d-spine" x1="40" y1="185" x2="488" y2="185"></line>
+  <!-- head -->
+  <rect class="d-head" x="490" y="150" width="158" height="70" rx="12"></rect>
+  <text class="d-lab" x="569" y="180" text-anchor="middle">Express orders</text>
+  <text class="d-lab" x="569" y="198" text-anchor="middle">delivered late</text>
+  <!-- top ribs -->
+  <line class="d-bone" x1="150" y1="185" x2="95" y2="70"></line>
+  <line class="d-bone" x1="280" y1="185" x2="225" y2="70"></line>
+  <line class="d-bone" x1="410" y1="185" x2="355" y2="70"></line>
+  <!-- bottom ribs -->
+  <line class="d-bone" x1="150" y1="185" x2="95" y2="300"></line>
+  <line class="d-bone" x1="280" y1="185" x2="225" y2="300"></line>
+  <line class="d-bone" x1="410" y1="185" x2="355" y2="300"></line>
+  <!-- top category labels -->
+  <rect class="d-cat" x="48" y="46" width="96" height="24" rx="7"></rect><text class="d-catlab" x="96" y="62" text-anchor="middle">Process</text>
+  <rect class="d-cat" x="178" y="46" width="96" height="24" rx="7"></rect><text class="d-catlab" x="226" y="62" text-anchor="middle">Systems</text>
+  <rect class="d-cat" x="308" y="46" width="110" height="24" rx="7"></rect><text class="d-catlab" x="363" y="62" text-anchor="middle">Measurement</text>
+  <!-- bottom category labels -->
+  <rect class="d-cat" x="48" y="304" width="96" height="24" rx="7"></rect><text class="d-catlab" x="96" y="320" text-anchor="middle">People</text>
+  <rect class="d-cat" x="178" y="304" width="96" height="24" rx="7"></rect><text class="d-catlab" x="226" y="320" text-anchor="middle">Suppliers</text>
+  <rect class="d-cat" x="308" y="304" width="96" height="24" rx="7"></rect><text class="d-catlab" x="356" y="320" text-anchor="middle">Policy</text>
+  <!-- example causes (top) -->
+  <text class="d-txt" x="116" y="104">Batch release 3×/day</text>
+  <text class="d-txt" x="150" y="128">No priority for express</text>
+  <text class="d-txt" x="246" y="104">No rush-order alert</text>
+  <text class="d-txt" x="268" y="128">No stock check at order</text>
+  <text class="d-txt" x="374" y="104">“Late” ill-defined</text>
+  <text class="d-txt" x="392" y="128">No on-time dashboard</text>
+  <!-- example causes (bottom) -->
+  <text class="d-txt" x="116" y="270">Cut-off unknown to staff</text>
+  <text class="d-txt" x="150" y="248">No Monday cover</text>
+  <text class="d-txt" x="246" y="270">Back-orders</text>
+  <text class="d-txt" x="268" y="248">Long supplier lead time</text>
+  <text class="d-txt" x="374" y="270">Promise set by marketing</text>
+  <text class="d-txt" x="392" y="248">Cut-off vs promise clash</text>
+</svg></div><figcaption>A fishbone groups every <em>possible</em> cause by category. It doesn’t prove anything — it stops you overlooking a whole class of cause before you move to data.</figcaption></figure>
+<p>The categories are just prompts to make sure you think widely. The classic manufacturing set is the <strong>6 Ms</strong> — Machine, Method, Material, Man (people), Measurement, Mother Nature (environment). For office and service work, a friendlier set is <strong>People, Process, Technology/Systems, Materials/Suppliers, Measurement, Environment/Policy</strong> (sometimes called the 4 Ps plus a couple). Use whichever set fits; the point is that each category pulls your attention somewhere you might not have looked. Notice how our fishbone surfaced a "Measurement" cause ("late" is ill-defined, no dashboard) that a single 5-Whys chain would have sailed straight past.</p>
+<p><strong>How to build one (about 30 minutes with a few colleagues):</strong></p>
+<ol>
+<li>Write the problem in the head — the same sharp statement from Module 1.</li>
+<li>Draw the spine and label your category bones.</li>
+<li>Under each category, brainstorm possible causes. For each one, you can even run a mini 5-Whys to push deeper down that bone. Write everything; don't judge yet.</li>
+<li>Step back and look across the whole skeleton. Where are the clusters? Which causes appear under more than one category?</li>
+<li><strong>Circle the 2–4 causes you most suspect.</strong> These are your <em>hypotheses</em> — the ones you'll test with data in Lesson 10. The fishbone's job ends here: it has made sure your shortlist of suspects is complete.</li>
+</ol>
+<blockquote><p>The 5 Whys and the fishbone are partners, not rivals. The fishbone spreads <em>wide</em> (all the categories of cause); the 5 Whys drills <em>deep</em> (down one cause to its root). Build the fishbone first to find the branches worth drilling, then 5-Whys the most promising ones.</p></blockquote>
+<h3>Key terms</h3>
+<ul>
+<li><strong>Fishbone / Ishikawa / cause-and-effect diagram</strong> — a diagram that organises possible causes by category (Kaoru Ishikawa, 1960s).</li>
+<li><strong>6 Ms</strong> — Machine, Method, Material, Man, Measurement, Mother Nature (environment); the classic category set.</li>
+<li><strong>Categories as prompts</strong> — each branch forces you to look somewhere you might have missed.</li>
+<li><strong>Hypotheses</strong> — the handful of suspected causes you’ll test with data.</li>
+</ul>
+<h3>Do this (40 min)</h3>
+<p>Open the <a href="../tools/fishbone.html">Fishbone template</a>. Put your problem in the head and brainstorm at least two possible causes under each of 4–6 categories — push yourself to fill the category that feels empty, because that's the one you've been ignoring. Circle your top 2–4 suspects. Keep them; Lesson 10 is where you put them on trial.</p>
+<h3>Self-check</h3>
+<ol>
+<li><strong>What does a fishbone do that a single 5-Whys chain can’t?</strong> <details class="answer"><summary>Show answer</summary><div class="ans">It spreads across all categories of cause at once, so you don’t fix one trail and miss others.</div></details></li>
+<li><strong>Does a fishbone prove a cause?</strong> <details class="answer"><summary>Show answer</summary><div class="ans">No — it organises <em>possible</em> causes so you don’t overlook a category; you still test the suspects with data.</div></details></li>
+<li><strong>Name three fishbone categories useful for office/service work.</strong> <details class="answer"><summary>Show answer</summary><div class="ans">Any of: People, Process, Technology/Systems, Materials/Suppliers, Measurement, Environment/Policy.</div></details></li>
+</ol>
+<hr>
+
+<div class="ep-head" id="ep-9"><h2>Lesson 9 — Pareto: finding the vital few</h2><label class="ep-check"><input type="checkbox" class="cb week-cb" data-week="9" aria-label="Mark Lesson 9 complete"> Mark Lesson 9 complete</label></div>
+<div class="audio-block"><span class="audio-label">🎧 Listen to this episode</span><audio controls preload="metadata" src="../podcast/episode-09.mp3"></audio></div>
+<h3>Listen / read</h3>
+<p>You now have a shortlist of suspected causes. But they are not equal — and spreading your effort evenly across all of them is a classic way to work hard and change little. The <strong>Pareto principle</strong>, better known as the <strong>80/20 rule</strong>, says that <em>most of the effect comes from a few of the causes</em>. It's named after the economist <strong>Vilfredo Pareto</strong> (who noticed a few people owned most of the land) and was brought into quality work by <strong>Joseph Juran</strong>, who gave us the memorable phrase: focus on the <strong>"vital few"</strong>, not the <strong>"trivial many"</strong>.</p>
+<p>A <strong>Pareto chart</strong> makes this visible: count each cause, sort tallest-first, and add a running cumulative percentage. Take the check sheet from Lesson 6 (<code>late-delivery-reasons.csv</code>):</p>
+<div class="table-wrap"><table><thead><tr><th>Reason the order was late</th><th>Count</th><th>% of total</th><th>Cumulative %</th></tr></thead><tbody>
+<tr><td>Missed the 4pm carrier cut-off</td><td>94</td><td>50%</td><td><strong>50%</strong></td></tr>
+<tr><td>Item out of stock / back-ordered</td><td>52</td><td>28%</td><td><strong>78%</strong> ← top two</td></tr>
+<tr><td>Address / payment query</td><td>18</td><td>10%</td><td>88%</td></tr>
+<tr><td>Carrier delay in transit</td><td>14</td><td>7%</td><td>95%</td></tr>
+<tr><td>Pick/pack error, redo</td><td>9</td><td>5%</td><td>100%</td></tr>
+<tr><td><strong>Total</strong></td><td><strong>187</strong></td><td>100%</td><td>—</td></tr>
+</tbody></table></div>
+<p>The story is unmistakable: <strong>two causes make up 78%</strong> of all late orders. Fix the carrier cut-off problem and the back-order problem, and you've addressed nearly four of every five late deliveries — while the pick/pack errors everyone was arguing about account for just 5%. Pareto doesn't tell you the cause; it tells you <em>where the problem lives</em>, so you aim your limited time where it will actually move the number.</p>
+<p>Three cautions, so you use it honestly:</p>
+<ul>
+<li><strong>Count the right thing.</strong> A Pareto by <em>number</em> of late orders answers "what's most frequent?". A Pareto by <em>days late</em> or <em>cost</em> answers "what hurts most?" — and the two can rank differently. A rare cause that adds a week each time may beat a frequent cause that adds an hour. Decide what "big" means before you chart.</li>
+<li><strong>80/20 is a pattern, not a law.</strong> Sometimes it's 70/30, sometimes 90/10. The useful truth is just that causes are uneven — find the big ones.</li>
+<li><strong>Don't ignore a cheap fix on a small bar.</strong> If a "trivial many" cause costs nothing to eliminate, take the free win. Pareto guides priority; it doesn't forbid easy gains.</li>
+</ul>
+<h3>Key terms</h3>
+<ul>
+<li><strong>Pareto principle / 80-20 rule</strong> — most of the effect comes from a few of the causes.</li>
+<li><strong>Pareto chart</strong> — causes sorted tallest-first, with a running cumulative % line.</li>
+<li><strong>Vital few vs trivial many</strong> — the handful of big causes vs the rest (Juran).</li>
+<li><strong>Count vs cost</strong> — charting frequency vs impact can change the ranking; pick deliberately.</li>
+</ul>
+<h3>Do this (40 min)</h3>
+<p>Open the <a href="../tools/pareto.html">Pareto template</a> (it will sort and total for you) and feed it your own cause counts — or practise on <code>datasets/late-delivery-reasons.csv</code>. Read off the vital few. Then do it a second time weighting by impact (days late or cost) and see whether the top of the list changes. That comparison is where the insight hides.</p>
+<h3>Self-check</h3>
+<ol>
+<li><strong>What does a Pareto chart help you decide?</strong> <details class="answer"><summary>Show answer</summary><div class="ans">Which few causes to tackle first — where most of the problem actually lives.</div></details></li>
+<li><strong>Top two of five causes = 78% of late orders. What do you do?</strong> <details class="answer"><summary>Show answer</summary><div class="ans">Aim your effort at those two; the rest can wait (unless one is a free fix).</div></details></li>
+<li><strong>Why might charting by cost give a different answer than by count?</strong> <details class="answer"><summary>Show answer</summary><div class="ans">A rare cause can do large damage each time, outweighing a frequent but minor one.</div></details></li>
+</ol>
+<hr>
+
+<div class="ep-head" id="ep-10"><h2>Lesson 10 — Verify the cause (don’t just believe it)</h2><label class="ep-check"><input type="checkbox" class="cb week-cb" data-week="10" aria-label="Mark Lesson 10 complete"> Mark Lesson 10 complete</label></div>
+<div class="audio-block"><span class="audio-label">🎧 Listen to this episode</span><audio controls preload="metadata" src="../podcast/episode-10.mp3"></audio></div>
+<h3>Listen / read</h3>
+<p>Here is the step that separates a real problem solver from a confident guesser. You have a suspected root cause. <strong>Before you spend money fixing it, prove it.</strong> The single most expensive mistake in problem solving is to fall in love with a plausible cause and build an elaborate fix for something that wasn't actually the problem.</p>
+<p>Verifying doesn't mean a statistics degree. It means forcing the suspected cause to earn its conviction, three ways:</p>
+<p><strong>1 · Check it against the data you already have.</strong> A true cause leaves fingerprints. If "missed 4pm cut-off" is really the driver, then late orders should cluster in the <em>afternoon</em>, express should be hit harder than standard, and the lateness should be roughly a whole day (you missed a daily collection) — not random minutes. Go back to your stratified data from Module 2 and ask: <em>does the evidence fit the theory?</em> Our data did: afternoon, express, ~24h. If it hadn't, the theory would be dead, cheaply. This is the heart of it — <strong>a cause that doesn't match the pattern is not your cause.</strong></p>
+<p><strong>2 · Turn it off and on (the honest test).</strong> The strongest everyday proof is to change the suspected cause and watch the effect move. If you can, run a tiny safe test: for one afternoon, flag and hand-carry the express orders to the dock before 5pm, and see whether <em>those</em> orders arrive on time. If removing the cause removes the problem — and it comes back when you stop — you've as good as proven it. (This is a mini-experiment, and it's exactly the "Do" of the PDCA cycle you'll meet in Module 5.)</p>
+<p><strong>3 · Build the logic explicitly with a fault tree.</strong> For bigger or safety-related problems, a <strong>fault tree</strong> lays out the logic of failure from the top down: the problem at the top, and below it the combinations of causes that could produce it, joined by <strong>AND</strong> gates (all needed) and <strong>OR</strong> gates (any one is enough). It's the rigorous cousin of the fishbone: where the fishbone lists possibilities, the fault tree states exactly how they'd have to combine to cause the failure — which makes it easy to see which branch to test.</p>
+<p>Now, the two traps that ambush people at this stage:</p>
+<ul>
+<li><strong>Confirmation bias, again.</strong> Once you have a favourite cause, you'll unconsciously seek evidence <em>for</em> it. Counter it deliberately: ask "what would I expect to see if this were <em>not</em> the cause?" and go look for that. A theory you've genuinely tried to disprove and couldn't is worth ten you only tried to confirm.</li>
+<li><strong>Correlation isn't causation.</strong> Two things moving together doesn't mean one causes the other. Late orders rose when the new website launched — but maybe both were caused by the seasonal rush, not by each other. The turn-it-off test (#2) is what tells correlation and causation apart.</li>
+</ul>
+<h4>Root cause vs escape point</h4>
+<p>One last idea, borrowed from 8D, that makes your fix twice as strong. For any failure, ask <em>two</em> questions, not one: <strong>why did it happen?</strong> (the root cause) and <strong>why didn't we catch it?</strong> (the <em>escape point</em>). Our orders were late because express had no priority (root cause) — <em>and</em> nobody noticed the slide for weeks because there was no on-time dashboard (escape point). A complete fix addresses both: change the release rules <em>and</em> put a daily on-time number on a screen, so if it ever slips again, you'll know in a day, not a quarter.</p>
+<blockquote class="amber"><p><strong>The gate for leaving Diagnosis.</strong> You may move on to designing a fix only when you can finish this sentence with evidence behind it: <em>"The problem is caused mainly by ___, and here's how I know: ___."</em> If the second blank is a feeling, you're not done. Go verify.</p></blockquote>
+<h3>Key terms</h3>
+<ul>
+<li><strong>Verify the cause</strong> — prove a suspected cause with data or a test before fixing it.</li>
+<li><strong>Turn-it-off test</strong> — change the suspected cause and see if the effect moves (and returns) — the honest proof.</li>
+<li><strong>Fault tree</strong> — top-down logic of a failure, with AND/OR gates combining causes.</li>
+<li><strong>Correlation ≠ causation</strong> — moving together isn’t proof of cause.</li>
+<li><strong>Root cause vs escape point</strong> — why it happened vs why it wasn’t caught; fix both.</li>
+</ul>
+<h3>Do this (40 min)</h3>
+<p>Take the top suspect from your fishbone/Pareto. Write the one-sentence gate above and try to fill the second blank with real evidence. Then design the smallest safe "turn-it-off" test you could run this week. Finally, name your problem's <em>escape point</em>: why wasn't it caught sooner, and what cheap signal would catch it next time?</p>
+<h3>Self-check</h3>
+<ol>
+<li><strong>What’s the strongest everyday way to prove a cause?</strong> <details class="answer"><summary>Show answer</summary><div class="ans">Change (remove) the suspected cause and watch whether the problem goes away — and returns when you stop.</div></details></li>
+<li><strong>How do you fight confirmation bias when verifying?</strong> <details class="answer"><summary>Show answer</summary><div class="ans">Ask what you’d see if it were <em>not</em> the cause, and go look for that disproving evidence.</div></details></li>
+<li><strong>What is an “escape point”, and why address it?</strong> <details class="answer"><summary>Show answer</summary><div class="ans">Why the problem wasn’t caught; fixing it means a recurrence is spotted fast, not months later.</div></details></li>
+</ol>
+<hr>
+<h3>End of Module 3</h3>
+<p>You can now find a root cause <em>and prove it</em> — the skill most people never learn. Next, <strong>Module 4 · Solve</strong> — turn a verified cause into a chosen, de-risked countermeasure.</p>
+<div class="pagenav"><a href="02-understand.html">← 2 · Understand</a><a href="04-solve.html">4 · Solve →</a></div>
+</article></main>
+<footer><div class="wrap"><p>Systematic Problem Solving — A self-study course in systematic problem solving. Work through one lesson at a time; your progress saves in this browser. <a href="../index.html">Back to the curriculum</a>.</p></div></footer>
+<script src="../assets/curriculum.js"></script>
+<script>window.SPS_PAGE={"href": "lessons/03-root-cause.html", "title": "Find the Root Cause"};</script>
+<script src="../assets/app.js"></script>
+</body>
+</html>

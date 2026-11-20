@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Understand the Situation · Systematic Problem Solving</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a><header class="bar"><div class="wrap bar-in"><a class="brand" href="../index.html"><span class="belt"></span><span class="label"><b>SPS</b> Problem Solving</span></a><div class="bar-prog"><div class="track"><div class="fill" id="fill"></div></div><div class="prog-txt" id="progTxt">0 / 17 lessons</div></div><details class="nav"><summary>☰ Contents</summary><div class="nav-menu"><h5>Course</h5><a href="../index.html">Home / curriculum</a><a href="../podcast.html">🎧 Podcast (audio)</a><h5>Lessons</h5><a href="../lessons/00-foundations.html">0 · Foundations</a><a href="../lessons/01-define.html">1 · Define the Problem</a><a href="../lessons/02-understand.html">2 · Understand the Situation</a><a href="../lessons/03-root-cause.html">3 · Find the Root Cause</a><a href="../lessons/04-solve.html">4 · Solve</a><a href="../lessons/05-implement.html">5 · Implement & Sustain</a><a href="../lessons/06-master.html">6 · Master It</a><h5>Templates</h5><a href="../tools/problem-statement.html">Problem Statement</a><a href="../tools/is-is-not.html">Is / Is-Not</a><a href="../tools/logic-tree.html">Logic Tree</a><a href="../tools/5-whys.html">5 Whys</a><a href="../tools/fishbone.html">Fishbone</a><a href="../tools/pareto.html">Pareto</a><a href="../tools/decision-matrix.html">Decision Matrix</a><a href="../tools/impact-effort.html">Impact / Effort</a><a href="../tools/pdca.html">PDCA Plan</a><a href="../tools/a3.html">A3 One-Pager</a><h5>Reference</h5><a href="../reference/roadmap.html">The Roadmap</a><a href="../reference/method-map.html">Method Map</a><a href="../reference/rca-toolkit.html">Root-Cause Toolkit</a><a href="../reference/cognitive-traps.html">Cognitive Traps</a><a href="../reference/glossary.html">Glossary</a><a href="../reference/resources.html">Resources</a><a href="../reference/datasets.html">Practice Datasets</a></div></details><button class="icon-btn" id="theme" title="Toggle light / dark" aria-label="Toggle theme">◐</button></div></header>
+<main class="wrap" id="main"><article class="prose"><a class="lead-back" href="../index.html">← Course home</a>
+<h1>Module 2 · Understand the Situation (Lessons 5–6)</h1>
+<p>Between defining a problem and diagnosing it sits a step people love to skip: actually understanding how the work happens today. Skip it and your root-cause analysis becomes fiction — you'll analyse the process you <em>imagine</em>, not the one that exists. Two lessons: go and look, then gather just enough data.</p>
+<hr>
+
+<div class="ep-head" id="ep-5"><h2>Lesson 5 — Go and see: map the process as it really is</h2><label class="ep-check"><input type="checkbox" class="cb week-cb" data-week="5" aria-label="Mark Lesson 5 complete"> Mark Lesson 5 complete</label></div>
+<div class="audio-block"><span class="audio-label">🎧 Listen to this episode</span><audio controls preload="metadata" src="../podcast/episode-05.mp3"></audio></div>
+<h3>Listen / read</h3>
+<p>There's a word at the heart of the Toyota approach: <strong>gemba</strong> (Japanese for "the real place"). The principle is "go to the gemba" — go to where the work actually happens and watch it with your own eyes, rather than theorising from a meeting room. It sounds obvious. It is astonishingly rare, and almost every experienced problem solver will tell you the biggest surprises of their career came from finally going to look.</p>
+<p>Why the gap between the imagined process and the real one? Because the official process is what <em>should</em> happen; the real process is full of quiet workarounds people invented to get through the day — the sticky note on the monitor, the "oh, we always skip that field", the second spreadsheet nobody mentions. Those workarounds are often where your problem lives, and they're invisible from a desk.</p>
+<p>So the first tool of "Understand" is your own attention. Go watch an order actually get processed. Follow one from click to doorstep if you can. Ask the people doing the work — not "why are you slow?" but "show me how this really works, including the annoying bits". Treat them as the experts they are. You are not there to judge; you are there to see.</p>
+<p>As you watch, capture what you see as a <strong>process map</strong> — a simple picture of the steps in order. Keep it honest: map the process <em>as it is</em>, workarounds and all, not the tidy version in the handbook. For our worked example, a first pass might look like this:</p>
+<pre><code>[Customer places order]
+      ↓
+[Order sits in queue until batch release]  ← orders released to warehouse 3×/day
+      ↓
+[Warehouse picks items]  → (wait: item out of stock? → back-order)
+      ↓
+[Pack & print label]
+      ↓
+[Order waits on the dock for carrier]  ← carrier collects once daily, ~5pm
+      ↓
+[Carrier transit]
+      ↓
+[Delivered]</code></pre>
+<p>Even this rough map earns its keep. Two things jump out that no amount of meeting-room debate would have surfaced: orders are released to the warehouse only three times a day (so an order can sit for hours before anyone even starts it), and the carrier collects just once, at 5pm (so anything packed at 5:05pm waits ~24 hours). An express order placed at 4pm could miss both — exactly the pattern our Is/Is-Not analysis flagged in Lesson 4. The map didn't prove the cause, but it made the suspects visible.</p>
+<p>Two quick concepts to mark on any process map:</p>
+<ul>
+<li><strong>Value-add vs wait.</strong> Most of the elapsed time in a slow process is <em>waiting</em>, not working. Marking the waits (the queue, the dock) usually shows that the problem isn't that people are slow — it's that work sits idle between steps. That reframes the whole problem.</li>
+<li><strong>Hand-offs.</strong> Every time work passes from one person or system to another is a hand-off, and hand-offs are where things get dropped, delayed, and garbled. Count them; they're prime suspects.</li>
+</ul>
+<h3>Key terms</h3>
+<ul>
+<li><strong>Gemba</strong> — “the real place”; go and watch the work where it happens.</li>
+<li><strong>Process map</strong> — a simple ordered picture of the steps, drawn as the work <em>really</em> runs.</li>
+<li><strong>Wait vs value-add time</strong> — idle time between steps vs time actually spent doing the work.</li>
+<li><strong>Hand-off</strong> — work passing between people/systems; a common place for delay and error.</li>
+</ul>
+<h3>Do this (40 min)</h3>
+<p>Go and watch your process at least once, start to finish, in person if you possibly can. Draw the real steps in order (pen and paper is fine). Mark every wait with a clock and every hand-off with an arrow and a name. Count the hand-offs. You'll almost certainly map a step you didn't know existed.</p>
+<h3>Self-check</h3>
+<ol>
+<li><strong>What does “go to the gemba” mean, and why does it matter?</strong> <details class="answer"><summary>Show answer</summary><div class="ans">Go to where the work really happens and watch it — because the real process (with its workarounds) differs from the imagined one.</div></details></li>
+<li><strong>In a slow process, where does most of the elapsed time usually go?</strong> <details class="answer"><summary>Show answer</summary><div class="ans">Into waiting between steps, not into the work itself.</div></details></li>
+<li><strong>Why pay special attention to hand-offs?</strong> <details class="answer"><summary>Show answer</summary><div class="ans">Work passing between people/systems is where things get delayed, dropped or garbled.</div></details></li>
+</ol>
+<hr>
+
+<div class="ep-head" id="ep-6"><h2>Lesson 6 — Get the facts: simple data that tells the truth</h2><label class="ep-check"><input type="checkbox" class="cb week-cb" data-week="6" aria-label="Mark Lesson 6 complete"> Mark Lesson 6 complete</label></div>
+<div class="audio-block"><span class="audio-label">🎧 Listen to this episode</span><audio controls preload="metadata" src="../podcast/episode-06.mp3"></audio></div>
+<h3>Listen / read</h3>
+<p>You don't need statistics to be data-driven. You need a few honest numbers that replace "I feel like Mondays are bad" with "Mondays are bad, here's the count". Three humble tools do most of the work — and none requires more than a spreadsheet.</p>
+<p><strong>The check sheet.</strong> The simplest data tool there is: a tally. Decide what you want to count and what categories, then make a mark each time one happens. Want to know <em>why</em> orders are late? For two weeks, every time an order misses its date, tick the reason:</p>
+<div class="table-wrap"><table><thead><tr><th>Reason the order was late</th><th>Tally (2 weeks)</th><th>Count</th></tr></thead><tbody>
+<tr><td>Missed the 4pm carrier cut-off</td><td>||||| ||||| ||||| ||||| |||||&nbsp;…</td><td>94</td></tr>
+<tr><td>Item out of stock / back-ordered</td><td>||||| ||||| ||||| |||||</td><td>52</td></tr>
+<tr><td>Address / payment query held the order</td><td>||||| ||||| ||</td><td>18</td></tr>
+<tr><td>Carrier delay in transit</td><td>||||| ||||</td><td>14</td></tr>
+<tr><td>Pick/pack error, had to redo</td><td>||||| |</td><td>9</td></tr>
+</tbody></table></div>
+<p>That little table is gold. We'll turn it into a Pareto chart in Lesson 9 and let it tell us where to aim. (This is the dataset <code>late-delivery-reasons.csv</code> in the practice data.)</p>
+<p><strong>Stratification.</strong> This is the single most useful data idea for a beginner, and it just means <em>splitting the data into meaningful groups and comparing them</em>. An average hides everything; a stratified average reveals. "Average delivery time is 3.1 days" tells you nothing. Split it:</p>
+<ul>
+<li>By order type: standard 2.8 days, <strong>express 3.4 days</strong> (express is <em>slower</em> than standard — a scandal, and a huge clue).</li>
+<li>By day placed: Mon–Thu fine, <strong>Friday &amp; Monday orders much worse</strong>.</li>
+<li>By item: in-stock items fine, <strong>back-ordered items drag the tail</strong>.</li>
+</ul>
+<p>Each split that shows a big difference between groups is pointing at a cause. When someone hands you an average, your reflex should be: <em>"averaged over what? Split it."</em></p>
+<p><strong>The run chart.</strong> Plot your measure over time — date on the bottom, value up the side, dots joined by a line. It answers questions an average can't: Is it getting worse or better? Is there a trend, a cycle (those Mondays), or a sudden step-change on a particular date (did something change three months ago)? A run chart of weekly on-time % would likely show the drop beginning right when some change landed — a new carrier contract, a system update, a staffing cut. That date is a lead worth chasing.</p>
+<blockquote class="amber"><p><strong>Operational definitions.</strong> Before you count, agree exactly what you're counting. When is an order "late" — later than promised, or later than dispatched? Does the clock start at order or at payment? If two people would tally the same order differently, your data is noise. Nail the definition first; it's boring and it's essential.</p></blockquote>
+<p>That's enough data. You're not trying to prove things to three decimal places — you're trying to replace opinions with counts, and to find the groups and the moments where the problem concentrates. With the check sheet, stratification and a run chart, you now <em>know</em> roughly where and when the problem lives. Time to find out why.</p>
+<h3>Key terms</h3>
+<ul>
+<li><strong>Check sheet</strong> — a simple tally of how often each category occurs.</li>
+<li><strong>Stratification</strong> — splitting data into meaningful groups to compare them (the opposite of hiding in an average).</li>
+<li><strong>Run chart</strong> — a measure plotted over time, to reveal trends, cycles and step-changes.</li>
+<li><strong>Operational definition</strong> — an agreed, unambiguous rule for exactly what you’re measuring.</li>
+</ul>
+<h3>Do this (40 min)</h3>
+<p>Pick the one measure at the heart of your problem and write its operational definition in a single sentence. Then do one stratification: split your data by an obvious group (type, day, person, location) and compare. Did a big difference jump out? If you have dated data, sketch a quick run chart and look for the moment things changed. Open <code>datasets/late-delivery-reasons.csv</code> to see a filled-in check sheet you'll reuse in Lesson 9.</p>
+<h3>Self-check</h3>
+<ol>
+<li><strong>Why is a single average often misleading?</strong> <details class="answer"><summary>Show answer</summary><div class="ans">It hides differences between groups; stratifying (splitting) reveals where the problem really concentrates.</div></details></li>
+<li><strong>What can a run chart show that a single number can’t?</strong> <details class="answer"><summary>Show answer</summary><div class="ans">Trends, cycles, and sudden step-changes over time — including when a problem started.</div></details></li>
+<li><strong>Why agree an operational definition before counting?</strong> <details class="answer"><summary>Show answer</summary><div class="ans">So everyone counts the same thing the same way; otherwise the data is inconsistent and untrustworthy.</div></details></li>
+</ol>
+<hr>
+<h3>End of Module 2</h3>
+<p>You've seen the real process and gathered honest data about where and when the problem bites. Now the heart of the course: <strong>Module 3 · Diagnose</strong> — the 5 Whys, the fishbone, Pareto, and how to <em>verify</em> a root cause instead of just believing one.</p>
+<div class="pagenav"><a href="01-define.html">← 1 · Define</a><a href="03-root-cause.html">3 · Find the Root Cause →</a></div>
+</article></main>
+<footer><div class="wrap"><p>Systematic Problem Solving — A self-study course in systematic problem solving. Work through one lesson at a time; your progress saves in this browser. <a href="../index.html">Back to the curriculum</a>.</p></div></footer>
+<script src="../assets/curriculum.js"></script>
+<script>window.SPS_PAGE={"href": "lessons/02-understand.html", "title": "Understand the Situation"};</script>
+<script src="../assets/app.js"></script>
+</body>
+</html>

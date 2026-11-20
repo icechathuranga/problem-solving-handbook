@@ -1,0 +1,21 @@
+Lesson Nine. Pareto: finding the vital few.
+
+You now have a shortlist of suspected causes. But they are not equal — and spreading your effort evenly across all of them is a classic way to work hard and change little. The Pareto principle, better known as the eighty-twenty rule, says that most of the effect comes from a few of the causes. It's named after the economist Vilfredo Pareto, who noticed that a few people owned most of the land, and it was brought into quality work by Joseph Juran, who gave us the memorable phrase: focus on the vital few, not the trivial many.
+
+A Pareto chart makes this visible. You count each cause, sort them tallest first, and add a running cumulative percentage. Take the check sheet from Lesson Six. The biggest reason orders were late was missing the four p.m. carrier cut-off: ninety-four orders, which alone is fifty percent of the total. Next, out of stock, or back-ordered: fifty-two orders — and now the running total reaches seventy-eight percent. After that it drops off fast: address and payment queries, eighteen; carrier transit delays, fourteen; and pick-or-pack errors, just nine.
+
+The story is unmistakable. Two causes make up seventy-eight percent of all late orders. Fix the carrier cut-off problem and the back-order problem, and you've addressed nearly four of every five late deliveries — while the pick-and-pack errors everyone was arguing about account for just five percent. Pareto doesn't tell you the cause; it tells you where the problem lives, so you aim your limited time where it will actually move the number.
+
+Three cautions, so you use it honestly. First, count the right thing. A Pareto by number of late orders answers "what's most frequent?". A Pareto by days late, or by cost, answers "what hurts most?" — and the two can rank differently. A rare cause that adds a week each time may beat a frequent cause that adds an hour. So decide what "big" means before you chart. Second, eighty-twenty is a pattern, not a law. Sometimes it's seventy-thirty, sometimes ninety-ten. The useful truth is just that causes are uneven — find the big ones. And third, don't ignore a cheap fix on a small bar. If one of the trivial many costs nothing to eliminate, take the free win. Pareto guides priority; it doesn't forbid easy gains.
+
+For your exercise: feed your own cause counts into a Pareto, sort them, add the cumulative percentage, and read off the vital few. Then do it a second time, weighting by impact — days late, or cost — and see whether the top of the list changes. That comparison is where the insight hides.
+
+Now, three questions.
+
+One. What does a Pareto chart help you decide? ... Which few causes to tackle first — where most of the problem actually lives.
+
+Two. The top two of five causes make up seventy-eight percent of late orders. What do you do? ... Aim your effort at those two; the rest can wait, unless one is a free fix.
+
+Three. Why might charting by cost give a different answer than by count? ... Because a rare cause can do large damage each time, outweighing a frequent but minor one.
+
+Next, the step that separates real problem solvers from confident guessers: verifying the cause.

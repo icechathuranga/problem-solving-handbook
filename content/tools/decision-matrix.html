@@ -1,0 +1,21 @@
+<h1>Decision Matrix &amp; FMEA — [your options]</h1>
+<blockquote><p>Weighted matrix in <a href="../lessons/04-solve.html#ep-12">Lesson 12</a>; FMEA risk check in <a href="../lessons/04-solve.html#ep-13">Lesson 13</a>. Choose with explicit criteria, then stress-test the winner before you pilot.</p></blockquote>
+<h3>Weighted decision matrix</h3>
+<p>Set your criteria and weights <strong>first</strong> (before scoring), so you can't tune them to a favourite. Score each option 1–5 on each criterion (make "better" always higher — e.g. cheap = 5). Cell value = score × weight; total the row.</p>
+<div class="table-wrap"><table><thead><tr><th>Option ↓ / Criterion →</th><th>Effectiveness&nbsp;(×__)</th><th>Cost&nbsp;(×__)</th><th>Speed&nbsp;(×__)</th><th>Risk&nbsp;(×__)</th><th>Total</th></tr></thead><tbody>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+</tbody></table></div>
+<p><strong>Chosen option:</strong> ________________________ &nbsp; <strong>Trade-off I'm accepting:</strong> ________________________</p>
+<p><em>If two totals are within a few points, treat them as tied and decide on judgement — don't invent precision.</em></p>
+<hr>
+<h3 id="fmea">FMEA — how could the fix fail?</h3>
+<p>For each way your chosen fix could fail, score 1–10: <strong>Severity</strong> (how bad), <strong>Occurrence</strong> (how likely), <strong>Detection</strong> (how likely you'd <em>miss</em> it — high = bad). <strong>RPN = S × O × D</strong>. Tackle the biggest RPNs first — add a <a href="../lessons/04-solve.html#ep-13">poka-yoke</a> there.</p>
+<div class="table-wrap"><table><thead><tr><th>Failure mode (how it could go wrong)</th><th>S</th><th>O</th><th>D</th><th>RPN</th><th>Safeguard to add</th></tr></thead><tbody>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+</tbody></table></div>
+<h4>Worked example</h4>
+<p>Options for "orders late": auto-prioritise express (<strong>60</strong>) · second carrier collection (41) · hire a packer (30) → auto-prioritise wins. FMEA risk: "priority flag set on wrong orders" — S6 × O3 × D5 = <strong>RPN 90</strong> → add a daily check that standard-order times haven't slipped.</p>

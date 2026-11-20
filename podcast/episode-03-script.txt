@@ -1,0 +1,29 @@
+Lesson Three. Write a sharp problem statement.
+
+A problem well stated is half solved. Most failed problem solving fails right here — the "problem" is really a vague feeling, or worse, a solution in disguise, like "we need a new system". So let's turn a complaint into something precise enough that you'd know when it's fixed.
+
+A good problem statement does three things. It describes a gap. It uses facts, not blame. And it contains no cause and no solution. Let's take those one at a time.
+
+First, a problem is a gap. It's the distance between what is happening and what should be happening. No gap, no problem. So a good statement always has two numbers in it, at least roughly: the current state, and the target. "Orders are late" is a mood. "On-time delivery is running at eighty-two percent against our promise of ninety-eight percent" — that's a gap. And now it's a problem you can measure your way out of.
+
+Second, facts, not blame. "The warehouse is careless" is an accusation, and quietly, it's also a guess at the cause. It puts people on the defensive and locks you into one explanation before you've looked. Describe the effect the customer feels, in neutral language.
+
+Third, no cause, no solution. This is the discipline. "We're late because the new system is slow" smuggles in a cause you haven't proven. "We need to hire two more packers" is a solution wearing a problem's clothes. Strip both out. The statement says what, and how much. The rest of the course finds the why, and the what-to-do.
+
+A reliable way to get all the facts in is called five W, two H — seven questions. What is the problem? Where does it happen? When — since when, and what pattern? Who is affected? How is it seen or measured? How much — what's the size of the gap? And why does it matter? Notice that the only "why" there is about impact — why it matters — not cause. Keep it that way for now.
+
+Finally, make the statement SMART: Specific, Measurable, Agreed by everyone, Relevant, and Time-bound — with a date to improve it by. Pull it together into a sentence or two. Here's ours: "Over the last three months, on-time delivery has fallen to eighty-two percent against our ninety-eight percent promise — about a hundred and twenty late orders a week — driving refunds and poor reviews. We aim to reach ninety-five percent or better within eight weeks."
+
+Read that, and you can feel the difference. It's specific, it's measurable, it blames no one, it assumes no cause, and you'd know the moment it was solved. That is a problem you can actually work.
+
+For your exercise: run your own problem through the seven questions. Find the gap — current versus target, with numbers, even rough ones. Write one SMART sentence. Then check it against the three traps: any blame? any hidden cause? any smuggled solution? Cut them.
+
+Now, three quick questions.
+
+One. Every problem statement should contain a gap — what two things make a gap? ... The current state and the target state, ideally with numbers.
+
+Two. Why keep cause and solution out of the statement? ... Because they're guesses; stating them early anchors everyone and skips the diagnosis.
+
+Three. Rewrite "the website is rubbish" as a gap. ... For example: checkout completion is fifty-four percent, against an industry norm of about seventy percent. Any factual current-versus-target gap will do.
+
+Next time: how to sharpen and scope the problem, with Is / Is-Not analysis and logic trees.

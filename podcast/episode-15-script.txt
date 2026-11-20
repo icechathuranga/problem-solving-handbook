@@ -1,0 +1,27 @@
+Lesson Fifteen. Make it stick: standardise and hand off.
+
+Here's a law of improvement, learned the hard way by everyone who's done it: a fix that isn't locked in will slide back. The pilot works, everyone moves on to the next fire, and six months later the old way has quietly crept back, and the problem has returned. The whole project was then a loan, not an investment. This final step — sustaining — is what makes the gain permanent, and it's the step most often skipped.
+
+Four things lock a gain in. First, standard work. Write down the new way as the way — simply, visibly, where the work happens. Update the procedure, the checklist, the system's default, the training for new starters. The goal is that the new way is the path of least resistance: doing it right is easier than doing it wrong. This is where a poka-yoke pays off — if the system auto-prioritises express, there's no old way to slide back to. Standardising isn't bureaucracy; it's how you stop re-solving the same problem.
+
+Second, a measure that stays on. Remember the escape point — the reason nobody noticed the problem for weeks. Sustaining means fixing that, too: keep a simple metric visible, so a relapse shows up in days, not quarters. For us, a daily on-time rate on a shared screen. You don't need a fancy control chart; you need one honest number that somebody looks at. And decide the level that should trigger action — "if on-time drops below ninety-two percent for three days, investigate" — so the signal leads to a response, not just a shrug.
+
+Third, a named owner. An improvement with no owner is an orphan. Hand the standard, the measure, and the trigger to a specific person, whose ongoing job includes keeping this healthy — and make sure they know they own it. "The team" owning it means no one does.
+
+And fourth, close the loop, and share it. Confirm the gain held beyond the pilot — check the number a month later — then close the project deliberately: note the before and after, thank the people, and, the highest-value habit, look for where else this fix applies. If prioritising express orders fixed one warehouse, the other three probably have the same latent problem. The best problem solvers don't just fix one instance; they replicate the fix, and ask whether the root cause could be designed out everywhere at once.
+
+And then, the quiet truth of continuous improvement: a problem solved to a new standard reveals the next constraint. On-time is fixed; now the back-orders — that twenty-eight percent second bar on your Pareto — are the biggest remaining cause. The cycle begins again, a little better each turn. That's kaizen, and it's why this is a practice, not a one-off.
+
+So, the sustain checklist: new way written and visible; one metric still on; a trigger level agreed; a named owner who knows it; the gain confirmed a month later; and replication considered. Tick all six, and the problem is genuinely solved — not just quiet.
+
+For your exercise: write your new standard in a few plain steps. Define the one metric you'll keep visible, and the trigger level. Name the owner — an actual person. And list two other places the same fix might apply.
+
+Now, three questions.
+
+One. Why do unsustained improvements slide back? ... Because without a written standard, a live metric, and an owner, the old way quietly returns once attention moves on.
+
+Two. What's the point of keeping one metric visible after the fix? ... It closes the escape point — a relapse shows up in days, triggering a response, rather than going unnoticed.
+
+Three. What is replication, and why is it high-value? ... Applying the proven fix elsewhere it fits — one diagnosis yields many gains.
+
+One module left: choosing your approach, and running the whole thing yourself.

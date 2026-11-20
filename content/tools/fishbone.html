@@ -1,0 +1,45 @@
+<h1>Fishbone (Ishikawa) Diagram — [your problem]</h1>
+<blockquote><p>Covered in <a href="../lessons/03-root-cause.html#ep-8">Lesson 8</a>. Organise <em>all</em> possible causes by category before testing them. It doesn't prove a cause — it stops you overlooking a whole category.</p></blockquote>
+<p><strong>Problem (the "fish head"):</strong> ________________________________________</p>
+<p>Brainstorm at least two possible causes under each category. Use the <strong>6 Ms</strong> (Machine, Method, Material, Man, Measurement, Mother Nature) or the office set below. Push hardest on the category that feels empty.</p>
+<div class="table-wrap"><table><thead><tr><th>Category</th><th>Possible causes (brainstorm freely — judge later)</th></tr></thead><tbody>
+<tr><td>People</td><td></td></tr>
+<tr><td>Process / Method</td><td></td></tr>
+<tr><td>Technology / Systems</td><td></td></tr>
+<tr><td>Materials / Suppliers</td><td></td></tr>
+<tr><td>Measurement</td><td></td></tr>
+<tr><td>Environment / Policy</td><td></td></tr>
+</tbody></table></div>
+<p><strong>Circle your top 2–4 suspected causes (your hypotheses to verify):</strong> 1. ______ 2. ______ 3. ______</p>
+<p>Next: drill the strongest branch with the <a href="5-whys.html">5 Whys</a>, count them with <a href="pareto.html">Pareto</a>, then <a href="../lessons/03-root-cause.html#ep-10">verify</a> before fixing.</p>
+<h4>Worked example (late express orders)</h4>
+<figure class="fig"><div class="fig-wrap"><svg class="diagram" viewBox="0 0 660 360" role="img" aria-label="Worked fishbone for late express orders with six cause categories.">
+  <line class="d-spine" x1="40" y1="185" x2="488" y2="185"></line>
+  <rect class="d-head" x="490" y="150" width="158" height="70" rx="12"></rect>
+  <text class="d-lab" x="569" y="180" text-anchor="middle">Express orders</text>
+  <text class="d-lab" x="569" y="198" text-anchor="middle">delivered late</text>
+  <line class="d-bone" x1="150" y1="185" x2="95" y2="70"></line>
+  <line class="d-bone" x1="280" y1="185" x2="225" y2="70"></line>
+  <line class="d-bone" x1="410" y1="185" x2="355" y2="70"></line>
+  <line class="d-bone" x1="150" y1="185" x2="95" y2="300"></line>
+  <line class="d-bone" x1="280" y1="185" x2="225" y2="300"></line>
+  <line class="d-bone" x1="410" y1="185" x2="355" y2="300"></line>
+  <rect class="d-cat" x="48" y="46" width="96" height="24" rx="7"></rect><text class="d-catlab" x="96" y="62" text-anchor="middle">Process</text>
+  <rect class="d-cat" x="178" y="46" width="96" height="24" rx="7"></rect><text class="d-catlab" x="226" y="62" text-anchor="middle">Systems</text>
+  <rect class="d-cat" x="308" y="46" width="110" height="24" rx="7"></rect><text class="d-catlab" x="363" y="62" text-anchor="middle">Measurement</text>
+  <rect class="d-cat" x="48" y="304" width="96" height="24" rx="7"></rect><text class="d-catlab" x="96" y="320" text-anchor="middle">People</text>
+  <rect class="d-cat" x="178" y="304" width="96" height="24" rx="7"></rect><text class="d-catlab" x="226" y="320" text-anchor="middle">Suppliers</text>
+  <rect class="d-cat" x="308" y="304" width="96" height="24" rx="7"></rect><text class="d-catlab" x="356" y="320" text-anchor="middle">Policy</text>
+  <text class="d-txt" x="116" y="104">Batch release 3×/day</text>
+  <text class="d-txt" x="150" y="128">No priority for express</text>
+  <text class="d-txt" x="246" y="104">No rush-order alert</text>
+  <text class="d-txt" x="268" y="128">No stock check at order</text>
+  <text class="d-txt" x="374" y="104">“Late” ill-defined</text>
+  <text class="d-txt" x="392" y="128">No on-time dashboard</text>
+  <text class="d-txt" x="116" y="270">Cut-off unknown to staff</text>
+  <text class="d-txt" x="150" y="248">No Monday cover</text>
+  <text class="d-txt" x="246" y="270">Back-orders</text>
+  <text class="d-txt" x="268" y="248">Long supplier lead time</text>
+  <text class="d-txt" x="374" y="270">Promise set by marketing</text>
+  <text class="d-txt" x="392" y="248">Cut-off vs promise clash</text>
+</svg></div><figcaption>Every category pulls your attention somewhere you might miss — here, “Measurement” surfaces a cause a single 5 Whys would skip.</figcaption></figure>

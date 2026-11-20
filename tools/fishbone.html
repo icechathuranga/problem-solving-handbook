@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Fishbone · Systematic Problem Solving</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a><header class="bar"><div class="wrap bar-in"><a class="brand" href="../index.html"><span class="belt"></span><span class="label"><b>SPS</b> Problem Solving</span></a><div class="bar-prog"><div class="track"><div class="fill" id="fill"></div></div><div class="prog-txt" id="progTxt">0 / 17 lessons</div></div><details class="nav"><summary>☰ Contents</summary><div class="nav-menu"><h5>Course</h5><a href="../index.html">Home / curriculum</a><a href="../podcast.html">🎧 Podcast (audio)</a><h5>Lessons</h5><a href="../lessons/00-foundations.html">0 · Foundations</a><a href="../lessons/01-define.html">1 · Define the Problem</a><a href="../lessons/02-understand.html">2 · Understand the Situation</a><a href="../lessons/03-root-cause.html">3 · Find the Root Cause</a><a href="../lessons/04-solve.html">4 · Solve</a><a href="../lessons/05-implement.html">5 · Implement & Sustain</a><a href="../lessons/06-master.html">6 · Master It</a><h5>Templates</h5><a href="../tools/problem-statement.html">Problem Statement</a><a href="../tools/is-is-not.html">Is / Is-Not</a><a href="../tools/logic-tree.html">Logic Tree</a><a href="../tools/5-whys.html">5 Whys</a><a href="../tools/fishbone.html">Fishbone</a><a href="../tools/pareto.html">Pareto</a><a href="../tools/decision-matrix.html">Decision Matrix</a><a href="../tools/impact-effort.html">Impact / Effort</a><a href="../tools/pdca.html">PDCA Plan</a><a href="../tools/a3.html">A3 One-Pager</a><h5>Reference</h5><a href="../reference/roadmap.html">The Roadmap</a><a href="../reference/method-map.html">Method Map</a><a href="../reference/rca-toolkit.html">Root-Cause Toolkit</a><a href="../reference/cognitive-traps.html">Cognitive Traps</a><a href="../reference/glossary.html">Glossary</a><a href="../reference/resources.html">Resources</a><a href="../reference/datasets.html">Practice Datasets</a></div></details><button class="icon-btn" id="theme" title="Toggle light / dark" aria-label="Toggle theme">◐</button></div></header>
+<main class="wrap" id="main"><article class="prose"><a class="lead-back" href="../index.html">← Course home</a>
+<h1>Fishbone (Ishikawa) Diagram — [your problem]</h1>
+<blockquote><p>Covered in <a href="../lessons/03-root-cause.html#ep-8">Lesson 8</a>. Organise <em>all</em> possible causes by category before testing them. It doesn't prove a cause — it stops you overlooking a whole category.</p></blockquote>
+<p><strong>Problem (the "fish head"):</strong> ________________________________________</p>
+<p>Brainstorm at least two possible causes under each category. Use the <strong>6 Ms</strong> (Machine, Method, Material, Man, Measurement, Mother Nature) or the office set below. Push hardest on the category that feels empty.</p>
+<div class="table-wrap"><table><thead><tr><th>Category</th><th>Possible causes (brainstorm freely — judge later)</th></tr></thead><tbody>
+<tr><td>People</td><td></td></tr>
+<tr><td>Process / Method</td><td></td></tr>
+<tr><td>Technology / Systems</td><td></td></tr>
+<tr><td>Materials / Suppliers</td><td></td></tr>
+<tr><td>Measurement</td><td></td></tr>
+<tr><td>Environment / Policy</td><td></td></tr>
+</tbody></table></div>
+<p><strong>Circle your top 2–4 suspected causes (your hypotheses to verify):</strong> 1. ______ 2. ______ 3. ______</p>
+<p>Next: drill the strongest branch with the <a href="5-whys.html">5 Whys</a>, count them with <a href="pareto.html">Pareto</a>, then <a href="../lessons/03-root-cause.html#ep-10">verify</a> before fixing.</p>
+<h4>Worked example (late express orders)</h4>
+<figure class="fig"><div class="fig-wrap"><svg class="diagram" viewBox="0 0 660 360" role="img" aria-label="Worked fishbone for late express orders with six cause categories.">
+  <line class="d-spine" x1="40" y1="185" x2="488" y2="185"></line>
+  <rect class="d-head" x="490" y="150" width="158" height="70" rx="12"></rect>
+  <text class="d-lab" x="569" y="180" text-anchor="middle">Express orders</text>
+  <text class="d-lab" x="569" y="198" text-anchor="middle">delivered late</text>
+  <line class="d-bone" x1="150" y1="185" x2="95" y2="70"></line>
+  <line class="d-bone" x1="280" y1="185" x2="225" y2="70"></line>
+  <line class="d-bone" x1="410" y1="185" x2="355" y2="70"></line>
+  <line class="d-bone" x1="150" y1="185" x2="95" y2="300"></line>
+  <line class="d-bone" x1="280" y1="185" x2="225" y2="300"></line>
+  <line class="d-bone" x1="410" y1="185" x2="355" y2="300"></line>
+  <rect class="d-cat" x="48" y="46" width="96" height="24" rx="7"></rect><text class="d-catlab" x="96" y="62" text-anchor="middle">Process</text>
+  <rect class="d-cat" x="178" y="46" width="96" height="24" rx="7"></rect><text class="d-catlab" x="226" y="62" text-anchor="middle">Systems</text>
+  <rect class="d-cat" x="308" y="46" width="110" height="24" rx="7"></rect><text class="d-catlab" x="363" y="62" text-anchor="middle">Measurement</text>
+  <rect class="d-cat" x="48" y="304" width="96" height="24" rx="7"></rect><text class="d-catlab" x="96" y="320" text-anchor="middle">People</text>
+  <rect class="d-cat" x="178" y="304" width="96" height="24" rx="7"></rect><text class="d-catlab" x="226" y="320" text-anchor="middle">Suppliers</text>
+  <rect class="d-cat" x="308" y="304" width="96" height="24" rx="7"></rect><text class="d-catlab" x="356" y="320" text-anchor="middle">Policy</text>
+  <text class="d-txt" x="116" y="104">Batch release 3×/day</text>
+  <text class="d-txt" x="150" y="128">No priority for express</text>
+  <text class="d-txt" x="246" y="104">No rush-order alert</text>
+  <text class="d-txt" x="268" y="128">No stock check at order</text>
+  <text class="d-txt" x="374" y="104">“Late” ill-defined</text>
+  <text class="d-txt" x="392" y="128">No on-time dashboard</text>
+  <text class="d-txt" x="116" y="270">Cut-off unknown to staff</text>
+  <text class="d-txt" x="150" y="248">No Monday cover</text>
+  <text class="d-txt" x="246" y="270">Back-orders</text>
+  <text class="d-txt" x="268" y="248">Long supplier lead time</text>
+  <text class="d-txt" x="374" y="270">Promise set by marketing</text>
+  <text class="d-txt" x="392" y="248">Cut-off vs promise clash</text>
+</svg></div><figcaption>Every category pulls your attention somewhere you might miss — here, “Measurement” surfaces a cause a single 5 Whys would skip.</figcaption></figure>
+</article></main>
+<footer><div class="wrap"><p>Systematic Problem Solving — A self-study course in systematic problem solving. Work through one lesson at a time; your progress saves in this browser. <a href="../index.html">Back to the curriculum</a>.</p></div></footer>
+<script src="../assets/curriculum.js"></script>
+<script>window.SPS_PAGE={"href": "tools/fishbone.html", "title": "Fishbone"};</script>
+<script src="../assets/app.js"></script>
+</body>
+</html>

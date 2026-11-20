@@ -1,0 +1,15 @@
+Welcome to Systematic Problem Solving.
+
+If you've ever watched a team leap on a problem, pick a fix in the first thirty seconds, and then find the problem still there three weeks later, this course is for you. We're going to learn how to solve problems the disciplined way, so that the fixes you make actually hold.
+
+Here's the idea in one sentence. Most problem solving fails not because people aren't clever, but because they skip the middle. They jump from the symptom, the thing they can see and feel, straight to a solution, and they miss the two steps that matter most: understanding the problem, and finding its real cause. Being systematic simply means doing the steps in order, and not skipping the awkward middle.
+
+The course is built around one clear cycle with five steps. Define the problem. Understand how it really works. Diagnose the root cause. Solve it. And sustain the fix so it stays fixed. Every famous method, whether it's P D C A, D M A I C, eight D, or A three, is really just a flavour of that same loop. Learn the loop once, and the rest becomes easy to read.
+
+Along the way you'll learn the classic tools by hand: the Five Whys, the fishbone diagram, Pareto analysis, decision matrices, and mistake-proofing. And one ordinary problem threads through every lesson — customers whose orders keep arriving late — so you watch the tools connect into a single story instead of feeling like a random toolbox.
+
+Here's how each lesson works. There are four parts every time. First, listen or read — the idea in plain, spoken words, which is what you're hearing now. Second, key terms — every new word defined the first time you meet it. Third, do this — a small hands-on exercise with a ready-made template. And fourth, a self-check — three quick questions, so you know it stuck. You only need a notebook or a spreadsheet. No special software.
+
+There are seventeen short lessons across seven modules. Take them at whatever pace suits you — one a sitting is plenty. Tick each one off as you go, and your progress saves automatically.
+
+So let's begin where every good problem solver begins: not with the answer, but with the question. On to Lesson One.

@@ -1,0 +1,33 @@
+Lesson Seventeen. Capstone: run a problem end to end.
+
+Let's watch the whole method work, once, start to finish — the late-orders story stitched together — and then you'll run your own.
+
+We began with Define. Not "orders are late", but a measured gap: on-time delivery had fallen to eighty-two percent against a ninety-eight percent promise, about a hundred and twenty late orders a week, over three months — and we aimed for ninety-five percent or better in eight weeks. No blame, no cause, no solution.
+
+Then we scoped it. Is / Is-Not revealed the problem was really express orders, placed late in the day, especially Mondays — not all orders. And a logic tree split the delay into order entry, warehouse, carrier wait, and transit.
+
+Then we went to understand. Going to the gemba showed orders released to the warehouse only three times a day, and a single five p.m. carrier collection. A check sheet and stratification showed express was slower than standard — the smoking gun.
+
+Then we diagnosed. A fishbone spread the suspects across people, process, systems, suppliers, measurement, and policy. A Five Whys drilled the top one down to: the release rules were never updated to prioritise express. And Pareto showed two causes — missed cut-off, and back-orders — drove seventy-eight percent of the lateness.
+
+Then we verified. The data fit: afternoon, express, about twenty-four hours late. And a one-afternoon hand-carry test confirmed it — flagged express orders made the collection and arrived on time. We named the escape point, too: no on-time dashboard, so the slide went unnoticed for weeks.
+
+Then we solved. Brainstorming and a decision matrix chose "auto-prioritise express at release" — high impact, low effort — over hiring, or a second collection. Mistake-proofing made it a system rule, not a reminder. And a light F M E A flagged "wrong orders prioritised" as the risk to guard.
+
+And then we sustained. A two-week P D C A pilot, in one warehouse, lifted express on-time from about seventy percent to ninety-four. We standardised the rule, put a daily on-time number on a screen with a ninety-two percent trigger, gave it an owner, confirmed the gain a month on, and replicated it to the other warehouses. Next target: the back-orders.
+
+Notice what made it work. No step was skipped. Every claimed cause was checked. The fix aimed at a proven cause. And the gain was locked in. That's the whole discipline. The tools were just servants of that sequence.
+
+Now it's your turn. Take the problem you've carried since Lesson One, or a fresh one, and walk it through the nine steps on the capstone page: define, scope, understand, diagnose, verify, solve, pilot, sustain, and tell it on one A three page. Tick each box as you go.
+
+When all nine are ticked, you haven't just learned systematic problem solving — you've done it, end to end, on a real problem. From here, it's practice. The more problems you walk through the cycle, the more the sequence becomes instinct, until one day you catch yourself, mid-meeting, quietly asking "that might be the answer — what's the question?", and reaching, calmly, for the right tool.
+
+Three last questions.
+
+One. What mattered more in the worked case — the tools, or the sequence? ... The sequence — no step skipped, every cause verified. The tools just served it.
+
+Two. What's the single gate before designing any fix? ... A root cause verified with evidence, not just believed.
+
+Three. What makes the skill become instinct? ... Practice — running real problems through the full cycle, repeatedly.
+
+That's the course. You can now take any tangled problem, and move it, calmly and in order, from a vague complaint to a fix that stays fixed — and show your working. Go and find a problem worth solving. Well done.

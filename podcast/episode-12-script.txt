@@ -1,0 +1,25 @@
+Lesson Twelve. Choose wisely: decision matrices and trade-offs.
+
+Now converge. You have several candidate countermeasures, and you need to choose without the decision defaulting to whoever's most senior, or most insistent. Two tools — one quick, one careful.
+
+The quick one is the impact-effort matrix. Draw a two-by-two grid: impact, from low to high, up the side; effort, from low to high, along the bottom. Place each idea in the grid, and four zones appear. High impact, low effort: these are your quick wins — do them now. For us, that's automatically flagging express orders for priority picking: big effect, trivial to set up. High impact, high effort: the big bets — plan and resource these, like renegotiating a second daily carrier collection. Low impact, low effort: fill-ins, do them if you have spare time. And low impact, high effort: money pits — avoid them, like building a whole new warehouse system to fix one release rule.
+
+In five minutes, that usually surfaces an obvious quick win or two. For anything closer to call, go careful, with a weighted decision matrix. This one makes your judgement explicit, so it can be examined and argued with. List your options as rows. Choose the criteria that matter as columns — say effectiveness, cost, speed, and risk. Give each criterion a weight, for how much it matters. Score each option on each criterion, say one to five. Multiply by the weight, and total each row. Highest total wins — but as a prompt for discussion, not as an oracle.
+
+When we ran ours, "auto-prioritise express at release" scored highest, well ahead of adding a second collection or hiring a packer. But the number's real value is the conversation — "should effectiveness really outweigh cost?" — which drags hidden assumptions into the open, where the team can agree them.
+
+Two honest cautions. Don't invent false precision: if two totals are within a few points, treat them as tied, and decide on judgement. And beware fiddling the weights until your favourite wins — so set the weights before you score the options, not after.
+
+Finally, respect the trade-off. There is rarely a perfect option, only the best balance for your situation. Name what you're giving up. "The quick win is less thorough than the second collection, but it ships this week." A decision you can state the downside of is a decision you've actually made — not one you've talked yourself into.
+
+For your exercise: plot your candidate countermeasures on an impact-effort grid, and grab any quick wins. For the serious contenders, build a weighted decision matrix — agree your criteria and weights first, then score. And write one sentence naming the trade-off of your chosen option.
+
+Now, three questions.
+
+One. Which impact-effort zone do you act on first, and which do you avoid? ... Act on high-impact, low-effort quick wins; avoid low-impact, high-effort money pits.
+
+Two. Why set criteria weights before scoring options? ... So you can't, even unconsciously, tune the weights to make your favourite win.
+
+Three. The matrix is really a tool for what? ... Surfacing and agreeing the team's assumptions — the discussion matters more than the raw total.
+
+Next: how to de-risk the fix, with mistake-proofing and F M E A.

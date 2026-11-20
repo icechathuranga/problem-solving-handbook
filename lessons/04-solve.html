@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Solve · Systematic Problem Solving</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a><header class="bar"><div class="wrap bar-in"><a class="brand" href="../index.html"><span class="belt"></span><span class="label"><b>SPS</b> Problem Solving</span></a><div class="bar-prog"><div class="track"><div class="fill" id="fill"></div></div><div class="prog-txt" id="progTxt">0 / 17 lessons</div></div><details class="nav"><summary>☰ Contents</summary><div class="nav-menu"><h5>Course</h5><a href="../index.html">Home / curriculum</a><a href="../podcast.html">🎧 Podcast (audio)</a><h5>Lessons</h5><a href="../lessons/00-foundations.html">0 · Foundations</a><a href="../lessons/01-define.html">1 · Define the Problem</a><a href="../lessons/02-understand.html">2 · Understand the Situation</a><a href="../lessons/03-root-cause.html">3 · Find the Root Cause</a><a href="../lessons/04-solve.html">4 · Solve</a><a href="../lessons/05-implement.html">5 · Implement & Sustain</a><a href="../lessons/06-master.html">6 · Master It</a><h5>Templates</h5><a href="../tools/problem-statement.html">Problem Statement</a><a href="../tools/is-is-not.html">Is / Is-Not</a><a href="../tools/logic-tree.html">Logic Tree</a><a href="../tools/5-whys.html">5 Whys</a><a href="../tools/fishbone.html">Fishbone</a><a href="../tools/pareto.html">Pareto</a><a href="../tools/decision-matrix.html">Decision Matrix</a><a href="../tools/impact-effort.html">Impact / Effort</a><a href="../tools/pdca.html">PDCA Plan</a><a href="../tools/a3.html">A3 One-Pager</a><h5>Reference</h5><a href="../reference/roadmap.html">The Roadmap</a><a href="../reference/method-map.html">Method Map</a><a href="../reference/rca-toolkit.html">Root-Cause Toolkit</a><a href="../reference/cognitive-traps.html">Cognitive Traps</a><a href="../reference/glossary.html">Glossary</a><a href="../reference/resources.html">Resources</a><a href="../reference/datasets.html">Practice Datasets</a></div></details><button class="icon-btn" id="theme" title="Toggle light / dark" aria-label="Toggle theme">◐</button></div></header>
+<main class="wrap" id="main"><article class="prose"><a class="lead-back" href="../index.html">← Course home</a>
+<h1>Module 4 · Solve (Lessons 11–13)</h1>
+<p>Only now — with a verified root cause — do you earn the right to design a fix. And there's a craft to it: generate options widely before you judge them, choose with criteria instead of the loudest voice, and de-risk the chosen fix so it can't quietly fail. Three lessons.</p>
+<hr>
+
+<div class="ep-head" id="ep-11"><h2>Lesson 11 — Generate options: diverge before you converge</h2><label class="ep-check"><input type="checkbox" class="cb week-cb" data-week="11" aria-label="Mark Lesson 11 complete"> Mark Lesson 11 complete</label></div>
+<div class="audio-block"><span class="audio-label">🎧 Listen to this episode</span><audio controls preload="metadata" src="../podcast/episode-11.mp3"></audio></div>
+<h3>Listen / read</h3>
+<p>The commonest failure in solving is to take the <em>first</em> idea that works. It's rarely the best, just the fastest to mind. Good problem solvers deliberately split the work into two phases that must not mix: <strong>diverge</strong> (generate many options, judge none) and then <strong>converge</strong> (evaluate and choose). Mixing them is fatal — the moment you start criticising ideas, people stop offering them, and you're back to the first-idea trap.</p>
+<p>Start by reframing the cause as an open invitation. Our verified cause was "express orders have no priority in release". Phrase the challenge as a <strong>"How might we…"</strong> question: <em>"How might we make sure every express order reaches the dock before the carrier cut-off?"</em> "How might we" is a small trick with a big effect — it's optimistic (we <em>might</em>), collaborative (<em>we</em>), and open (many answers), which is exactly the mood that generates options.</p>
+<p><strong>Brainstorming that actually works.</strong> Group brainstorming has a bad reputation, deservedly, because it's usually done badly — the loudest person anchors everyone and quiet ideas die. Fix it with structure:</p>
+<ul>
+<li><strong>Silent first.</strong> Everyone writes ideas alone for five minutes <em>before</em> anyone speaks. This "brainwriting" doubles the number and variety of ideas, because nobody's anchored by the first thing said.</li>
+<li><strong>Quantity over quality, at first.</strong> Aim for a daft number — twenty, thirty ideas. Bad ideas spark good ones. No judging allowed yet, not even a wince.</li>
+<li><strong>Build on others.</strong> "Yes, and…" not "no, but…". Combine and mutate.</li>
+</ul>
+<p><strong>SCAMPER</strong> — a checklist to break you out of the obvious. When ideas dry up, run the challenge through seven prompts: <strong>S</strong>ubstitute, <strong>C</strong>ombine, <strong>A</strong>dapt, <strong>M</strong>odify, <strong>P</strong>ut to another use, <strong>E</strong>liminate, <strong>R</strong>everse. For our cut-off problem: <em>Eliminate</em> the batch release (release express orders instantly). <em>Reverse</em> the flow (pull express to the front of the queue). <em>Substitute</em> the carrier schedule (a second, later collection). <em>Combine</em> (one person owns express end-to-end). Each prompt pries loose an option you wouldn't have reached by staring harder.</p>
+<p>One crucial distinction to keep in mind as ideas appear: a <strong>countermeasure</strong> addresses the root cause; a <strong>band-aid</strong> (or "containment") just hides the symptom. "Email customers an apology" is a band-aid. "Auto-prioritise express orders at release" is a countermeasure. Band-aids aren't worthless — sometimes you need one to stop the bleeding <em>today</em> while you build the real fix — but never mistake one for the other, and never stop at the band-aid.</p>
+<h3>Key terms</h3>
+<ul>
+<li><strong>Diverge then converge</strong> — generate options without judging, then evaluate; never mix the two.</li>
+<li><strong>“How might we…”</strong> — an open, optimistic framing that invites many answers.</li>
+<li><strong>Brainwriting</strong> — silent individual idea-generation first, to beat anchoring and groupthink.</li>
+<li><strong>SCAMPER</strong> — Substitute, Combine, Adapt, Modify, Put to another use, Eliminate, Reverse.</li>
+<li><strong>Countermeasure vs band-aid</strong> — fixing the cause vs hiding the symptom.</li>
+</ul>
+<h3>Do this (30 min)</h3>
+<p>Turn your verified cause into a "How might we…" question. Set a timer and brainwrite at least 15 options alone before judging any. Dry up? Run SCAMPER's seven prompts over it. Finally, tag each idea C (countermeasure) or B (band-aid) — you should have several Cs to choose between next lesson.</p>
+<h3>Self-check</h3>
+<ol>
+<li><strong>Why keep “diverge” and “converge” strictly separate?</strong> <details class="answer"><summary>Show answer</summary><div class="ans">Judging ideas while generating them shuts down the flow; you end up with the first idea, not the best.</div></details></li>
+<li><strong>What does brainwriting fix about normal brainstorming?</strong> <details class="answer"><summary>Show answer</summary><div class="ans">Anchoring/groupthink — writing silently first produces more and more varied ideas.</div></details></li>
+<li><strong>Difference between a countermeasure and a band-aid?</strong> <details class="answer"><summary>Show answer</summary><div class="ans">A countermeasure addresses the root cause; a band-aid only hides the symptom.</div></details></li>
+</ol>
+<hr>
+
+<div class="ep-head" id="ep-12"><h2>Lesson 12 — Choose wisely: decision matrices &amp; trade-offs</h2><label class="ep-check"><input type="checkbox" class="cb week-cb" data-week="12" aria-label="Mark Lesson 12 complete"> Mark Lesson 12 complete</label></div>
+<div class="audio-block"><span class="audio-label">🎧 Listen to this episode</span><audio controls preload="metadata" src="../podcast/episode-12.mp3"></audio></div>
+<h3>Listen / read</h3>
+<p>Now converge. You have several candidate countermeasures; you need to choose without the decision defaulting to whoever's most senior or most insistent. Two tools, one quick and one careful.</p>
+<p><strong>The impact/effort matrix</strong> is the fast filter. Draw a 2×2: impact (low→high) up the side, effort (low→high) along the bottom. Place each idea. Four zones appear:</p>
+<ul>
+<li><strong>High impact, low effort — "quick wins".</strong> Do these now. (Instantly flag express orders for priority picking: big effect, trivial to configure.)</li>
+<li><strong>High impact, high effort — "big bets".</strong> Plan and resource these. (Renegotiate a second daily carrier collection.)</li>
+<li><strong>Low impact, low effort — "fill-ins".</strong> Do if spare time. (A tidier packing label.)</li>
+<li><strong>Low impact, high effort — "money pits".</strong> Avoid. (A whole new warehouse system to fix a release rule.)</li>
+</ul>
+<p>In five minutes this usually surfaces an obvious quick win or two. For anything closer to call, go careful with a <strong>weighted decision matrix</strong>.</p>
+<p>The weighted matrix makes your judgement explicit so it can be examined and argued with. Steps: list your options as rows; choose the criteria that matter as columns; give each criterion a <strong>weight</strong> (how much it matters); score each option on each criterion (say 1–5); multiply by the weight and total the row. Highest total wins — <em>as a prompt for discussion, not an oracle.</em></p>
+<div class="table-wrap"><table><thead><tr><th>Option ↓ / Criterion →</th><th>Effectiveness&nbsp;(×5)</th><th>Cost&nbsp;(×3)</th><th>Speed&nbsp;(×3)</th><th>Risk&nbsp;(×2)</th><th>Total</th></tr></thead><tbody>
+<tr><td>Auto-prioritise express at release</td><td>5 → 25</td><td>5 → 15</td><td>4 → 12</td><td>4 → 8</td><td><strong>60</strong></td></tr>
+<tr><td>Add a second carrier collection</td><td>4 → 20</td><td>2 → 6</td><td>3 → 9</td><td>3 → 6</td><td>41</td></tr>
+<tr><td>Hire an extra packer</td><td>2 → 10</td><td>2 → 6</td><td>2 → 6</td><td>4 → 8</td><td>30</td></tr>
+</tbody></table></div>
+<p>(Score each criterion so that "better" is always higher — e.g. for Cost, 5 = cheap. The matrix now says what your gut suspected: auto-prioritising express is the strongest first move. But the number's real value is the <em>conversation</em> — "should effectiveness really outweigh cost 5 to 3?" — which drags hidden assumptions into the open where the team can agree them.)</p>
+<p>Two honest cautions: don't invent false precision (if two totals are within a few points, treat them as tied and decide on judgement), and beware fiddling the weights until your favourite wins — set the weights <em>before</em> you score the options, not after.</p>
+<p>Finally, respect the <strong>trade-off</strong>. There is rarely a perfect option, only the best balance for your situation. Name what you're giving up ("the quick win is less thorough than the second collection, but it ships this week"). A decision you can state the downside of is a decision you've actually made, not one you've talked yourself into.</p>
+<h3>Key terms</h3>
+<ul>
+<li><strong>Impact/effort matrix</strong> — a 2×2 that sorts ideas into quick wins, big bets, fill-ins and money pits.</li>
+<li><strong>Weighted decision matrix</strong> — options × weighted criteria, scored and totalled, to make judgement explicit.</li>
+<li><strong>Weight</strong> — how much a criterion matters; set it before scoring to stay honest.</li>
+<li><strong>Trade-off</strong> — the downside you knowingly accept when you choose.</li>
+</ul>
+<h3>Do this (35 min)</h3>
+<p>Plot your candidate countermeasures on the <a href="../tools/impact-effort.html">Impact/Effort template</a>; grab any quick wins. For the serious contenders, open the <a href="../tools/decision-matrix.html">Decision Matrix template</a>, agree your criteria and weights <em>first</em>, then score. Write one sentence naming the trade-off of your chosen option.</p>
+<h3>Self-check</h3>
+<ol>
+<li><strong>Which impact/effort zone do you act on first, and which do you avoid?</strong> <details class="answer"><summary>Show answer</summary><div class="ans">Act on high-impact/low-effort “quick wins”; avoid low-impact/high-effort “money pits”.</div></details></li>
+<li><strong>Why set criteria weights before scoring options?</strong> <details class="answer"><summary>Show answer</summary><div class="ans">So you can’t (even unconsciously) tune the weights to make your favourite win.</div></details></li>
+<li><strong>The matrix is really a tool for what?</strong> <details class="answer"><summary>Show answer</summary><div class="ans">Surfacing and agreeing the team’s assumptions — the discussion matters more than the raw total.</div></details></li>
+</ol>
+<hr>
+
+<div class="ep-head" id="ep-13"><h2>Lesson 13 — De-risk the fix: mistake-proofing &amp; FMEA</h2><label class="ep-check"><input type="checkbox" class="cb week-cb" data-week="13" aria-label="Mark Lesson 13 complete"> Mark Lesson 13 complete</label></div>
+<div class="audio-block"><span class="audio-label">🎧 Listen to this episode</span><audio controls preload="metadata" src="../podcast/episode-13.mp3"></audio></div>
+<h3>Listen / read</h3>
+<p>You've chosen a countermeasure. Before you roll it out, two moves make it far more likely to work and far less likely to bite you: design it so the mistake <em>can't</em> happen, and look ahead for how it might fail.</p>
+<p><strong>Poka-yoke (mistake-proofing).</strong> This Japanese term (roughly "avoid inadvertent errors"), from the Toyota engineer Shigeo Shingo, is one of the most beautiful ideas in problem solving. Instead of asking people to <em>try harder not to make a mistake</em> — which always fails eventually, because humans — you redesign the task so the mistake is impossible or instantly obvious. Everyday examples: a USB-C plug that fits either way up so you can't insert it wrong; a car that won't start unless it's in park; a form that won't submit until the required field is filled. There's a hierarchy, best first:</p>
+<ol>
+<li><strong>Elimination</strong> — remove the chance entirely. (Release express orders instantly, so there's no queue to get stuck in.)</li>
+<li><strong>Prevention</strong> — make the error physically/logically impossible. (The system <em>won't let</em> an express order be batched; it jumps the queue automatically.)</li>
+<li><strong>Detection</strong> — catch it immediately if it slips through. (A screen flashes any express order still unpacked by 3pm.)</li>
+</ol>
+<p>Notice how much stronger these are than "remind the team to watch for express orders". A reminder relies on memory and attention; a poka-yoke relies on the design. Whenever your fix is "people will remember to…", push it up the hierarchy until the system carries the load instead of the human.</p>
+<p><strong>A light FMEA — look before it fails.</strong> <strong>FMEA</strong> stands for <em>Failure Modes and Effects Analysis</em>: a structured way to ask, of your new fix, "what could go wrong, how bad, how likely, and would we notice?" You don't need the full automotive version. For each way the fix could fail (a <em>failure mode</em>), score three things 1–10:</p>
+<ul>
+<li><strong>Severity</strong> — how bad if it happens?</li>
+<li><strong>Occurrence</strong> — how likely to happen?</li>
+<li><strong>Detection</strong> — how likely we'd <em>miss</em> it (here, high = bad: 10 means we'd never notice).</li>
+</ul>
+<p>Multiply them for a <strong>Risk Priority Number (RPN) = S × O × D</strong>, and tackle the biggest numbers first. For "auto-prioritise express": a failure mode might be "the priority flag is set on the wrong orders, delaying standard ones". Severity 6, Occurrence 3, Detection 5 → RPN 90 — worth adding a check. This little table turns "I hope it works" into a ranked list of what to shore up before launch, and it pairs naturally with poka-yoke: your highest RPNs are exactly where to add a mistake-proofing step.</p>
+<blockquote class="amber"><p>The goal of this lesson in one line: <strong>make the right thing the easy thing, and know in advance how your fix could break.</strong> A countermeasure that depends on everyone being careful forever is not finished.</p></blockquote>
+<h3>Key terms</h3>
+<ul>
+<li><strong>Poka-yoke (mistake-proofing)</strong> — designing the task so the error can’t happen or is instantly caught.</li>
+<li><strong>Elimination / Prevention / Detection</strong> — the mistake-proofing hierarchy, strongest first.</li>
+<li><strong>FMEA</strong> — Failure Modes and Effects Analysis; anticipating how a fix could fail.</li>
+<li><strong>RPN</strong> — Risk Priority Number = Severity × Occurrence × Detection; tackle the highest first.</li>
+</ul>
+<h3>Do this (35 min)</h3>
+<p>Take your chosen countermeasure. Push it up the poka-yoke hierarchy: can you move it from "people remember" to "the system prevents"? Then open the <a href="../tools/decision-matrix.html#fmea">FMEA section</a> of the templates, list 3–5 ways your fix could fail, score S/O/D, and compute RPN. Add a safeguard to your top one or two risks before you pilot.</p>
+<h3>Self-check</h3>
+<ol>
+<li><strong>Why is a poka-yoke stronger than “remind people to be careful”?</strong> <details class="answer"><summary>Show answer</summary><div class="ans">It relies on the design, not on human memory/attention, which eventually fails.</div></details></li>
+<li><strong>Order the mistake-proofing hierarchy, strongest first.</strong> <details class="answer"><summary>Show answer</summary><div class="ans">Elimination → Prevention → Detection.</div></details></li>
+<li><strong>In FMEA, does a high Detection score mean good or bad?</strong> <details class="answer"><summary>Show answer</summary><div class="ans">Bad — a high Detection score means you’re unlikely to catch the failure.</div></details></li>
+</ol>
+<hr>
+<h3>End of Module 4</h3>
+<p>You have a chosen, mistake-proofed, risk-checked countermeasure. Now make it real without betting the business on it: <strong>Module 5 · Implement &amp; Sustain</strong>.</p>
+<div class="pagenav"><a href="03-root-cause.html">← 3 · Find the Root Cause</a><a href="05-implement.html">5 · Implement &amp; Sustain →</a></div>
+</article></main>
+<footer><div class="wrap"><p>Systematic Problem Solving — A self-study course in systematic problem solving. Work through one lesson at a time; your progress saves in this browser. <a href="../index.html">Back to the curriculum</a>.</p></div></footer>
+<script src="../assets/curriculum.js"></script>
+<script>window.SPS_PAGE={"href": "lessons/04-solve.html", "title": "Solve"};</script>
+<script src="../assets/app.js"></script>
+</body>
+</html>

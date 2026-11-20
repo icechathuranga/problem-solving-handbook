@@ -1,0 +1,25 @@
+Lesson Eight. The fishbone, or Ishikawa, diagram.
+
+The Five Whys follows one trail. But most real problems have several contributing causes, scattered across different parts of the work. The fishbone diagram is the tool for seeing them all at once, so you don't fix one trail and miss the others. It's also called the Ishikawa diagram, after Kaoru Ishikawa, who developed it in the nineteen sixties, or simply the cause-and-effect diagram.
+
+Let me paint it for you, because it really is drawn like a fish skeleton. On the right-hand side is the fish's head, and inside it you write the problem — for us, "express orders delivered late". A horizontal line, the spine, runs across to that head. And off the spine, slanting away like the bones of a fish, branch several big ribs. Each rib is a category of cause. And off each rib, you hang the specific possible causes.
+
+For our example, imagine six ribs. Along the top: Process, Systems, and Measurement. Along the bottom: People, Suppliers, and Policy. Now we brainstorm causes onto each. Under Process: orders released only three times a day; no priority for express. Under Systems: no rush-order alert; no stock check when the order is placed. Under Measurement: "late" is ill-defined; there's no on-time dashboard. Under People: the cut-off time isn't known to the floor staff; no cover on Mondays. Under Suppliers: back-orders; long supplier lead times. And under Policy: the delivery promise was set by marketing, not operations, so the promise and the cut-off clash.
+
+The categories are just prompts, to make sure you think widely. The classic manufacturing set is called the six M's — Machine, Method, Material, Man, Measurement, and Mother Nature, meaning the environment. For office and service work, a friendlier set is People, Process, Technology, Materials or Suppliers, Measurement, and Environment or Policy. Use whichever fits. The point is that each category pulls your attention somewhere you might not have looked. Notice how ours surfaced a Measurement cause — that "late" is ill-defined, with no dashboard — which a single Five Whys chain would have sailed straight past.
+
+To build one, in about half an hour with a few colleagues: write the problem in the head. Draw the spine and label your category ribs. Under each category, brainstorm possible causes — and for any cause, you can even run a mini Five Whys to push deeper. Write everything; don't judge yet. Then step back and look across the whole skeleton. Where are the clusters? Which causes appear under more than one category? And finally — circle the two to four causes you most suspect. Those are your hypotheses, the ones you'll test with data. The fishbone's job ends there: it has made sure your shortlist of suspects is complete.
+
+So think of the Five Whys and the fishbone as partners, not rivals. The fishbone spreads wide, across all the categories of cause. The Five Whys drills deep, down one cause to its root. Build the fishbone first, to find the branches worth drilling, then Five-Whys the most promising ones.
+
+For your exercise: put your problem in the head, and brainstorm at least two possible causes under each of four to six categories. Push yourself to fill the category that feels empty — because that's the one you've been ignoring. Then circle your top two to four suspects.
+
+Now, three questions.
+
+One. What does a fishbone do that a single Five Whys chain can't? ... It spreads across all categories of cause at once, so you don't fix one trail and miss others.
+
+Two. Does a fishbone prove a cause? ... No — it organises possible causes so you don't overlook a category; you still test the suspects with data.
+
+Three. Name three fishbone categories useful for office or service work. ... Any of: People, Process, Technology, Suppliers, Measurement, or Environment and Policy.
+
+Next: Pareto — finding the vital few.
